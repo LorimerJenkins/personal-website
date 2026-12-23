@@ -808,12 +808,14 @@ function ShopContent() {
               <p className={styles.policyText}>
                 We currently ship to the <strong>United Kingdom</strong> and the{" "}
                 <strong>United States</strong>. For orders outside of these
-                regions, please email{" "}
+                regions, please message me on{" "}
                 <a
-                  href="mailto:heylorimerjenkins@gmail.com"
+                  href="https://www.linkedin.com/in/lorimerjenkins"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className={styles.policyLink}
                 >
-                  heylorimerjenkins@gmail.com
+                  LinkedIn
                 </a>{" "}
                 and we&apos;ll do our best to accommodate you.
               </p>
