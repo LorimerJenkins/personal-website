@@ -251,7 +251,6 @@ function Header() {
   const filmsText = isLoading ? "Films" : t("films");
   const travelText = isLoading ? "Travel" : t("travel");
   const chessText = isLoading ? "Chess" : t("chess");
-  const shopText = isLoading ? "Shop" : t("shop");
   const searchPlaceholder = isLoading
     ? "Search languages..."
     : t("searchLanguages");
@@ -272,10 +271,6 @@ function Header() {
         { href: "/projects", label: projectsText },
         { href: "/angel", label: angelText },
       ],
-    },
-    // Other
-    {
-      links: [{ href: "/shop", label: shopText }],
     },
     // Personal / Leisure
     {
