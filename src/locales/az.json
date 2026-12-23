@@ -162,9 +162,6 @@
       "Düzgün olmayan proqram istifadə edərək ehtiyatsızlıqdan binlərlə dollar haqqı itirdim",
       "Şəxsi eqo inkişaf etdirdim və sonra onu itirdim"
     ],
-    "ctaTitle": "Maraqlı bir şey qurursuz?",
-    "ctaText": "Bunu eşitmək istərdim.",
-    "getInTouch": "Mənə əsər-u nəsri yaz",
     "disclosuresText": "Oxuyun məni",
     "disclosuresLinkText": "fərqli sərmayə açıqlamalarını",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "UK İnvestor Statusu",
         "content": "Mən Maliyyə Xidmətləri və Bazar Qanunu 2000-ə (Maliyyə Təbliği) Sərəncamı 2005-in altında **Öz-Sertifikəli Sofistikasiyalı Investor**yəm. Mən son iki il ərzində kiçik və orta müəssisələrin maliyyə təminatının verilməsində peşəkar imkan ərzində işlədiyim zəmində (erkən mərhələ investisiyasını əhatə edən blockchain akselerator proqramları üçün müqavələçi olaraq) kvalifiy olaraq kvalifike oluram.",
         "note": "**Təsisçilər üçün:** İnvestisiya materiallarını mənə paylaşaraq, siz UK Maliyyə Təbliyi rejiminə görə müvafiq yoxlamalar apardığınızı və məsələn mənə belə kommunikasiyaları almaq haqqı olduğunu başa düşürsünüz. Əgər siz pitch paylaşmamaqdan əvvəl öz-sertifikasiya forması imzalamağımı istəsəniz, mən buna razıyam."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Əgər sizin bu açıqlamalar haqqında hər hansı sualınız varsa, lütfən mənə heylorimerjenkins@gmail.com əlaqəsində əlaqə saxlayın."
       }
     ]
   },
@@ -795,7 +785,6 @@
   },
   "About": {
     "description": "Mən İngiltərədən olan təsisçiyəm 🇬🇧 və Pierbridge-i qururam - kripto layihələrini satın alan və onları daha irəli aparmaq istəyən operatorlara təhvil edən bir özəl kapital firması. Krpto, startaplar və proqram təminatı inkişafı məni maraqlandırır. Mən risq kapitalı və aktyorluq sahəsində təcrübəyə sahibəm. Həm də tam qatlaqlı developer və məzmun yaradıcısıyam.",
-    "getInTouch": "Əlaqə saxlayın",
     "tagline": "TƏSSƏBBÜSÇÜ • İNŞAAT MƏSLƏHƏTÇISI • TVORCLAR • İNVESTOR",
     "mumQuote": "\"Cədd peşəkar iş adamı\"",
     "mumAttribution": "~ mənim Anam"
@@ -844,12 +833,8 @@
     "a1": "Mən kripto üçün özəl kapital firması olan Pierbridge-i quran təsisçiyəm. Biz həqiqi texnologiyası və həqiqi istifadəçiləri olan, lakin təsisçilərinin heç bir çıxış yolu olmayan layihələri satın alırıq və onları onları idarə etmək istəyən operatorlara təhvil edirik. Həm də erkən mərhələdə startaplara mələk investor kimi sərmayə qoyuram və startaplar, kripto və açıq quruculuq haqqında məzmun yaradıram.",
     "q2": "Siz konsultasiya və ya məsləhətçi işi üçün mövcudsunuz?",
     "a2": "Mən məsləhətçi işi etmirəm, çünki hesab edirəm ki, məsləhətçilər çox vaxt uyğunsuz ola bilərlər. Mən birbaşa qurma üçün kömək etmək istədiyim founder-lərə fərdi investisiya qoymağı üstün tuturam.",
-    "q3": "Mən startupu necə təqdim edə biləm?",
-    "a3": "Pitch deck-iniz ilə mənim [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) ünvanına e-poçt göndərin. Tipik olaraq pre-seed raundlarda $10,000-ə qədər investisiya edirəm.",
     "q4": "Siz hansı texnologiyalarla işləyirsiniz?",
-    "a4": "Mən əsasən TypeScript, React, Next.js və blokçeyn texnologiyaları ilə işləyirəm. Mən öz-özünü öyrətmiş tam stack tərtibatçıyam.",
-    "q5": "Mən sizin podcast-inizə qonaq ola biləm?",
-    "a5": "Mən həmişə maraqlı founder-lər, investor-lər və qurucularla danışmaq istəyirəm. [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) ünvanına email vasitəsilə özünüz haqqında və nə müzakirə etmək istədiyiniz haqqında az məlumat ilə əlaqə saxlayın."
+    "a4": "Mən əsasən TypeScript, React, Next.js və blokçeyn texnologiyaları ilə işləyirəm. Mən öz-özünü öyrətmiş tam stack tərtibatçıyam."
   },
   "FilmsPage": {
     "loading": "Yüklənir...",

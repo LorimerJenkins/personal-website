@@ -161,9 +161,6 @@
       "Na rasa kudin dala dubudu zuwa kudin tattalin arziƙi daga kuskure na ba ta hankali ta amfani da software daidai ba",
       "Na haɓaka kuma na rasa ganin ƙasuwar bayina"
     ],
-    "ctaTitle": "Ba ku abubuwan da suka mace?",
-    "ctaText": "Ina jin daɗi na jarikin abubuwan.",
-    "getInTouch": "Ka yi wasan ƙarfe",
     "disclosuresText": "Karana",
     "disclosuresLinkText": "bayyananniyar jarin malaika nawa",
     "portfolioTitle": "The Sqaud",
@@ -326,13 +323,6 @@
         "title": "Matsayi na Mai Jiya na UK",
         "content": "Ni **Mai Jiya na Kanta-Gida na Tutiya** a ƙarƙashin Aikin Aiki na Kasuwa kuma Kasuwa na 2000 (Balewa ta Shawarwari) Oda 2005. Na gamsu akan ƙasis na aiki a muhalli na karɓo kudin ba da kasuwa mai ƙancinki kuma kaɗan shekara cikin nan (a matsayin dan kakakin gida don hanyoyin kasuwa na sararin samaniya masu jinyawa jiya na farkon matsayi).",
         "note": "**Don Magajiya:** Ta aika abubuwan jiya zuwa ni, ka tabbatar cewa ka yi bincike ta musamman a ƙarƙashin ka'idodin Balewa ta Kasuwa na UK kuma ka tunani daidai cewa ni na zama abin karɓa saɗa gida. Idan ka bukaci ni ni sanya sani na kaintaccen asira kafin aika gida, na kuwa jin dadi in yi haka."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Idan ka da wuni game da bayyananniyar nan, tunkaɗa ni a heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -792,7 +782,6 @@
   },
   "About": {
     "description": "Ni magajiya daga England 🇬🇧 ina gina Pierbridge, kamfanin private equity da ke siyan ayyukan crypto waɗanda masu karantawa ba su da waje na fita, kuma ina ba wa masu aiki waɗanda zasu ɗauki su gaba. Ina sha'awar crypto, startups da haɓaka software. Ina da asali a cikin venture capital da aiki a wasan kwaikwayo. Ni ma developer na full-stack da mai abubuwan sadarwa.",
-    "getInTouch": "Tuntubi ni",
     "tagline": "MAI KASUA • GIDA • MAI ƘIRƘIRA • MAI SAKA JARI",
     "mumQuote": "\"Ɗan kasuwa mai sana'a\"",
     "mumAttribution": "~ Mahaifiyata"
@@ -841,12 +830,8 @@
     "a1": "Ni magajiya ina gina Pierbridge, kamfanin private equity na crypto. Mun sayi ayyukan da ke da ainihin fasaha da ainihin masu amfani waɗanda masu karantawa ba su da hanya ta fita, sannan mun fitar da su ga masu aiki waɗanda ke so su gudanar da su. Na ma ba da kuɗi ga startups na farko-matakin kuma ina ƙirƙirar abubuwan sadarwa game da startups, crypto, da gini a jama'a.",
     "q2": "Kana da sauri don aiki na shawarwari ko gida?",
     "a2": "Ba ni da aiki na shawarwari saboda na gaskata cewa masu shawarwari sau da yawa ba su daidai ba. Na fi so in jefa kudin angelus a kan masu kafa da na so in gida a kai.",
-    "q3": "Yaya za ni iya gabatar mani startup na?",
-    "a3": "Aika min e-mail a [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) tare da deck na pitch ɗin ka. Yawanci na saka jari har zuwa $10,000 a cikin rounds na pre-seed.",
     "q4": "Wajen fasahar da kake aiki da ita?",
-    "a4": "Ina aiki da TypeScript, React, Next.js, da blockchain technologies. Ni developer mai cikakke stack da na koya kansu.",
-    "q5": "Zan iya zama mawakin jirgin sauka a kan podkastinka?",
-    "a5": "Koyaushe nake neman magana da manufofi mai ban sha'awa, masu jefa kudin, da masu gina. Ka tunkaari ta imel a [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) tare da wani abu ne game da kanaka da abin da kake son kumanta."
+    "a4": "Ina aiki da TypeScript, React, Next.js, da blockchain technologies. Ni developer mai cikakke stack da na koya kansu."
   },
   "FilmsPage": {
     "loading": "Ana jira...",

@@ -163,9 +163,6 @@
       "Kehilangan benar-benar ribuan dolar kepada yuran daripada kesilapan cuai menggunakan perisian yang tidak betul",
       "Membangun dan kehilangan ego peribadi"
     ],
-    "ctaTitle": "Membina sesuatu yang menarik?",
-    "ctaText": "Saya ingin mendengarnya.",
-    "getInTouch": "Buat pitching kepada saya",
     "disclosuresText": "Baca saya",
     "disclosuresLinkText": "pendedahan pelaburan malaikat",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Status Pelabur UK",
         "content": "Saya adalah **Pelabur Sofistikasi Tersertifikasi Sendiri** di bawah Akta Perkhidmatan Kewangan dan Pasaran 2000 (Promosi Kewangan) Perintah 2005. Saya layak berdasarkan pengalaman bekerja dalam kapasiti profesional dalam penyediaan kewangan untuk perusahaan kecil dan sederhana dalam dua tahun yang lalu (sebagai kontraktor untuk program pemecut blokchain yang melibatkan pelaburan tahap awal).",
         "note": "**Untuk Pengasas:** Dengan berkongsi bahan pelaburan dengan saya, anda mengesahkan bahawa anda telah menjalankan pemeriksaan yang sesuai di bawah rejim Promosi Kewangan UK dan dengan wajar percaya bahawa saya layak menerima komunikasi tersebut. Jika anda memerlukan saya menandatangani borang pensertifikatan diri sebelum berkongsi pitch anda, saya gembira berbuat demikian."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Jika anda mempunyai sebarang soalan tentang pendedahan ini, sila hubungi saya di heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Saya adalah pengasas dari England 🇬🇧 yang membangun Pierbridge, sebuah firma ekuiti swasta yang membeli projek crypto yang pengasasnya tidak mempunyai jalan keluar, dan menyerahkannya kepada pengendali yang akan membawanya lebih jauh. Saya berminat dalam crypto, startup dan pembangunan perisian. Saya mempunyai latar belakang dalam modal teroka dan seni lakon. Saya juga seorang pembangun full-stack dan pencipta kandungan.",
-    "getInTouch": "Hubungi saya",
     "tagline": "USAHAWAN • PEMBINA • PENCIPTA • PELABUR",
     "mumQuote": "\"Seorang lelaki perniagaan profesional\"",
     "mumAttribution": "~ ibu saya"
@@ -852,12 +841,8 @@
     "a1": "Saya adalah pengasas yang membangun Pierbridge, sebuah firma ekuiti swasta untuk crypto. Kami membeli projek dengan teknologi sebenar dan pengguna sebenar yang pengasasnya tidak mempunyai cara untuk keluar, kemudian melepaskannya kepada pengendali yang ingin menjalankannya. Saya juga melabur malaikat dalam startup peringkat awal dan membuat kandungan tentang startup, crypto, dan pembinaan secara terbuka.",
     "q2": "Adakah anda tersedia untuk kerja perundingan atau nasihat?",
     "a2": "Saya tidak melakukan kerja nasihat kerana saya percaya penasihat sering tidak selaras. Saya lebih suka melabur sebagai malaikat dalam pengasas yang ingin saya bantu membina secara langsung.",
-    "q3": "Bagaimana cara saya membentangkan syarikat permulaan saya kepada anda?",
-    "a3": "Hantar saya email di [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) dengan deck pitch anda. Saya biasanya melabur sehingga $10,000 dalam putaran pra-benih.",
     "q4": "Teknologi apakah yang anda gunakan?",
-    "a4": "Saya terutamanya bekerja dengan TypeScript, React, Next.js, dan teknologi blockchain. Saya seorang pembangun full-stack yang belajar sendiri.",
-    "q5": "Bolehkah saya menjadi tetamu dalam podcast anda?",
-    "a5": "Saya selalu mencari untuk berbincang dengan pengasas, pelabur, dan pembina yang menarik. Hubungi melalui email di [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) dengan maklumat sedikit tentang diri anda dan apa yang anda ingin bincangkan."
+    "a4": "Saya terutamanya bekerja dengan TypeScript, React, Next.js, dan teknologi blockchain. Saya seorang pembangun full-stack yang belajar sendiri."
   },
   "FilmsPage": {
     "loading": "Memuatkan...",

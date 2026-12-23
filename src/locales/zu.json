@@ -162,9 +162,6 @@
       "Ngalahlela izinkulungwane zedola emalini evela kumiphutha engenkanya njengokusebenzisa isofthiwe engalungile",
       "Ngakha indlela yokuzikhethela kanobuntu futhi ngayilahla"
     ],
-    "ctaTitle": "Ukwakha okuthinta?",
-    "ctaText": "Nginguthanda ukuzwa ngako.",
-    "getInTouch": "Nikele nami",
     "disclosuresText": "Funda",
     "disclosuresLinkText": "idingilizane lamangeli eangeli elami",
     "portfolioTitle": "Iqembu",
@@ -329,13 +326,6 @@
         "title": "Isigaba Somuntu Ozikhethele Engilizweni",
         "content": "Ngimutu **Umuntu Ozifisele Okukuhlolwa** ngaphansi kwenqubo ye-Imikhakha ye-Fayinansi kunye ne-Amahkethi Act 2000 (Umgomo Wokuthumela Ikhanselo) 2005. Ngiyahlongwa ngesinqumo sokusebenza ngenhloso yefayinansi yamakampani amancane futhi asemidlala ekulobeni eminyakeni emibili edlule (njengomumeme womkhankaso we-blockchain obandakanyela okutshalwa kwesandi).",
         "note": "**Abashali:** Ngokusithumela imathiriyeli yesitshalo sama, uyaqinisekisa ukuthi wenzile ukuhlola okufanele ngaphansi komgomo wokuthumela ikhanselo lase-UK futhi unengqondo okuzwakalisa ukuthi ngihlongile ukutereza olulwazi onjalo. Uma ufuna ukuthi ngisayine ifomu lokuzikhethela phambi kokusithumela isikhalazo sakho, ngilutalela."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Uma unemibuzo mayelana nalezi zizindikimba, sicela uxhumane nami ku-heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -795,7 +785,6 @@
   },
   "About": {
     "description": "Ngiyisikhulumi ovela e-England 🇬🇧 okwakha i-Pierbridge, inkampani ye-private equity ethenga ama-crypto projects lapho abafundi bayo babengenankho yokuphuma, futhi ibanika abasebenzi abazothatha iProject ngaphandle. Ndinomdlandla ekukhathazeni ngo-crypto, ama-startup nakunethologwa kwesoftware. Nemininingwane yami eku-venture capital kanye nokusebenza. Ngiyindeveloper enezinto zonke (full-stack) kanye nomuntu ozenzela imihlobo.",
-    "getInTouch": "Xhumana nami",
     "tagline": "UMUNTU WEZOBUNJINIYELA • UMAKHI • UMUSUMBI • UMNUMZANE WEZIMALI",
     "mumQuote": "\"Umuntu wesifazane omkhulu osebenza ngegcina\"",
     "mumAttribution": "~ uNkosikazi wami"
@@ -844,12 +833,8 @@
     "a1": "Ngiyisikhulumi okwakha i-Pierbridge, inkampani ye-private equity ye-crypto. Sithenge amaprojekthi enamatekhnoloji okweli futhi abadlali abakhoqayo abafundi bawo babengenankho yokwephuma, bese sibanikeza asebenzi abafuna ukubasebenzisa. Nami ngikhipha imali e-angel ekuqaleni kwezindlela zokukhuphula kanye nokwakha imibhalo nge-startup, crypto, nokukha ubwethu.",
     "q2": "Ingabe ufunekile ukuthi wenze umsebenzi wokubonisisa noma wokukhombisa?",
     "a2": "Angikwazi umsebenzi wokukhombisa ngoba ngikhumbula ukuthi okukhombiwe kudala akuhlangene. Ngikhetha ukubuyelela nangempela kumakhasimende abangafuni ukwakha nabo.",
-    "q3": "Ngubani indlela engingakupha ngayo i-startup yakho?",
-    "a3": "Ngithumelele i-imeyili ku-[heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) enezincwajana zakho zokuphakamisela imali. Ngokuvamile ngimumuza kuze kufike ku-$10,000 kumigubazelo ye-pre-seed.",
     "q4": "Yiziphi izinzuzo zamatheknoloji ozisebenzisayo?",
-    "a4": "Ngiyasebenza ikakhulukazi ne-TypeScript, React, Next.js, kanye nezobuchwepheshe be-blockchain. Ngingu-full-stack developer ozifundisele.",
-    "q5": "Ngingaba umsangeli kumakaseti akho?",
-    "a5": "Ngihlala ngikhangela ukukhuluma nabakhasimende abamangalisayo, abatshali bentengo, nabakhi. Fika nge-imeyili ku-[heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) enolwazi oluqondene nawe kanye nokukhuluma nako."
+    "a4": "Ngiyasebenza ikakhulukazi ne-TypeScript, React, Next.js, kanye nezobuchwepheshe be-blockchain. Ngingu-full-stack developer ozifundisele."
   },
   "FilmsPage": {
     "loading": "Kulayisha...",

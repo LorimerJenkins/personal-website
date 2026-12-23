@@ -162,9 +162,6 @@
       "Noto'g'ri dasturiy ta'minot ishlatish orqali xarajatlardan o'n minglagan dollarni yo'qotdi",
       "Shaxsiy egomni o'zlashtirib oldi va yo'qotdi"
     ],
-    "ctaTitle": "Qiziqarli biror narsani quray olasizmi?",
-    "ctaText": "Men uni eshitishni istardim.",
-    "getInTouch": "Menga pitch qil",
     "disclosuresText": "Mening",
     "disclosuresLinkText": "angel investitsiya oshkoraliklari",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "Britaniya Investor Holati",
         "content": "Men 2005 yil Moliyaviy Xizmatlar va Bozor Ishlari Qonunining (Moliyaviy Reklama) Tartibi bo'yicha **O'z-O'zidan Tasdiqlangan Sofistikatsiyalangan Investor**. Men kichik va o'rta masshtabdagi korxonalarni moliya berish ko'lamisida professional sharoitda ishlagan va so'nggi ikki yil davomida blokvchain akseleratorlari dasturlarining shartnomasi bo'yicha (erta bosqich investitsiyasini o'z ichiga oladi) kvalik qilaman.",
         "note": "**Asoschilarga:** Investment materiallarini men bilan baham ko'rish orqali siz Britaniya Moliyaviy Reklama rejimlari bo'yicha tegishli tekshiruvlarni o'tkaziganingizni tasdiqlaysiz va men bunday kommunikatsiyalarni qabul qilishni sababga asosalanganligini oqilona ishlatasiz. Agar siz mening pitchingizni baham ko'rishdan oldin mustaqil tasdiqlash shaklini imzolashimni kerak bo'lsa, men buni qilishga tayyorman."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Agar siz bu ogohlantirishlar haqida savollarga ega bo'lsangiz, iltimos, men bilan heylorimerjenkins@gmail.com orqali bog'laning."
       }
     ]
   },
@@ -795,7 +785,6 @@
   },
   "About": {
     "description": "Men Angliyadan 🇬🇧 asoschiman, Pierbridge-ni yaratayotgan bo'laman - bu crypto loyihalarini sotib oladigan xususiy kapital firmasidir, ularning asoschilari chiqib ketish yo'liga ega emas, va ularni keyingi bosqichga olib boradigan operatorlarga topshiradi. Men crypto, startuplar va dasturiy ta'minot ishlanmalariga qiziqaman. Men venture capital va aktyorlik sohasida tajribaga egaman. Men shuningdek, full-stack dasturchiman va kontent yaratuvchiman.",
-    "getInTouch": "Bog'lanish",
     "tagline": "TADBIRKOR • QURUVCHI • IJODKOR • INVESTOR",
     "mumQuote": "\"Мр профессионал ишчи\"",
     "mumAttribution": "~ менинг Онам"
@@ -844,12 +833,8 @@
     "a1": "Men Pierbridge-ni yaratayotgan asoschiman - bu crypto uchun xususiy kapital firmasidir. Biz haqiqiy texnologiya va haqiqiy foydalanuvchilarga ega loyihalarni sotib olamiz, ularning asoschilari chiqib ketish yo'liga ega emas, keyin ularni ularni boshqarishni xohlaydigan operatorlarga topshiramiz. Men shuningdek, erta bosqichdagi startuplarga angel investor sifatida investitsiya qilaman va startuplar, crypto va ochiq qurilish haqida kontent yarataman.",
     "q2": "Siz konsalting yoki maslahatchillik ishiga dostupmi?",
     "a2": "Men maslahatchillik ishini qilmayman, chunki maslahatchilar koʻincha noʻ tugʻallanmaganligi sababli. Men oʻzim qurish uchun birga turgan asos sanoqchilar uchun farishta sarmoyasini qilishni afzal koʻraman.",
-    "q3": "Mening startapimni qanday taklif qilishim mumkin?",
-    "a3": "Quyidagi elektron pochta manziliga [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) yuqori loyiha bilan xabar yuboring. Men odatda pre-seed raundlarda $10,000 gacha investitsiya qilaman.",
     "q4": "Siz qanday texnologiyalar bilan ishlaysiz?",
-    "a4": "Men asosan TypeScript, React, Next.js va blokchain texnologiyalari bilan ishlaymin. Men o'z-o'zini o'rgitgan full-stack dasturchisiman.",
-    "q5": "Men sizning podkastingizda mehmoni boʻla olamizmi?",
-    "a5": "Men qiziqarli asos sanoqchilar, investorlar va quriluvchilar bilan gaplashishni har doim qidiryapman. Email orqali [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) manziliga oʻzingiz va nima haqida gaplashmoqchi ekanligingiz haqida biroz ma'lumot bilan aloqaga chiqing."
+    "a4": "Men asosan TypeScript, React, Next.js va blokchain texnologiyalari bilan ishlaymin. Men o'z-o'zini o'rgitgan full-stack dasturchisiman."
   },
   "FilmsPage": {
     "loading": "Yuklanmoqda...",

@@ -163,9 +163,6 @@
       "Colli miloedd o ddoleri yn llythrennol i ffioedd o gamgymeriadau di-ofal gan ddefnyddio meddalwedd anghywir",
       "Datblygu ac ynfydwch personol coll"
     ],
-    "ctaTitle": "Adeiladu rhywbeth didorol?",
-    "ctaText": "Hoffwn glywed am hynny.",
-    "getInTouch": "Cyflwyniad i mi",
     "disclosuresText": "Darllenwch fy",
     "disclosuresLinkText": "datgeliadau buddsoddi angal",
     "portfolioTitle": "Y Sqaud",
@@ -330,13 +327,6 @@
         "title": "Statws Buddsoddi'r Deyrnas Unedig",
         "content": "Rwyf yn **Fuddsoddwr Soffistigedig Hunganfydodol** o dan Ddeddf Gwasanaethau Ariannol a Marchnadoedd 2000 (Gorchymyn Hyrwyddo Ariannol) 2005. Rwy'n cymhwyso ar sail fy mod wedi gweithio mewn capasiti proffesiynol ym mhddarparu cyllid ar gyfer busnesau bach a chanolig yn y ddwy flynedd ddiwethaf (fel contractwr ar gyfer rhaglenni cyflymydd blocwdin sy'n cynnwys buddsoddi cynnar).",
         "note": "**Ar gyfer Sefydlwyr:** Trwy rannu deunydd buddsoddi â mi, cadarnhewch eich bod wedi cynnal gwiriad priodol o dan y Drefn Hyrwyddo Ariannol y Deyrnas Unedig ac yn rhesymol gredu fy mod yn gymwys i dderbyn y fath gyfathrebiadau. Os oes angen i mi lofnodi ffurflen hunan-dystiolaethu cyn rhannu eich pitch, rwyf yn hapus i wneud hynny."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Os oes gennych unrhyw gwestiynau am y datgeliadau hyn, cysylltwch â mi yn heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Rwy'n sylfaenydd o Loegr 🇬🇧 yn adeiladu Pierbridge, cwmni ecwiti preifat sy'n prynu prosiectau crypto y mae eu sylfaenwyr heb unman i allforio, ac yn eu rhoi i weithredwyr a fydd yn eu cymryd ymhellach. Rwy'n diddordeb mewn crypto, startups a datblygiad meddalwedd. Mae gen i gefndir mewn cyfalaf risg ac actio. Rwy'n ddatblygwr llawn stak ac awdur cynnwys hefyd.",
-    "getInTouch": "Cysylltu â mi",
     "tagline": "ENTREPRENEUR • ADEILADWR • CRËWR • BUDDSODDWR",
     "mumQuote": "\"Mr dyn busnes proffesiynol\"",
     "mumAttribution": "~ fy Mam"
@@ -852,12 +841,8 @@
     "a1": "Rwy'n sylfaenydd yn adeiladu Pierbridge, cwmni ecwiti preifat ar gyfer crypto. Rydyn ni'n prynu prosiectau gyda thechnoleg go iawn ac aiddefnyddwyr go iawn y mae gan eu sylfaenwyr ddim ffordd allan, yna'n eu troelli allan i weithredwyr sydd eisiau eu rhedeg. Rwy'n hefyd yn buddsoddi angel mewn startups yn yr awr gynnar ac yn creu cynnwys am startups, crypto, a datblygiad yn gyhoeddus.",
     "q2": "Ydych chi ar gael ar gyfer gwaith ymgynghori neu fe-ymgynghori?",
     "a2": "Nid wyf yn gwneud gwaith ymgynghori gan fy mod yn credu bod ymgynghorwyr yn aml yn ddidaliad. Rwy'n well gan fuddsoddi angel mewn sefydlwyr yr hoffwn eu helpu i adeiladu gyda nhw yn uniongyrchol.",
-    "q3": "Sut y gallaf ddangos fy nghychwyn busnes i chi?",
-    "a3": "Anfon neges e-bost ataf yn [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) gyda'ch pack taflenni cais. Rwyf yn nodweddiadol yn buddsoddi hyd at $10,000 mewn rowndiau cyn-had.",
     "q4": "Pa dechnolegau ydych chi'n gweithio gyda nhw?",
-    "a4": "Rwy'n gweithio'n bennaf gyda TypeScript, React, Next.js, a thechnolegau blockchain. Rwy'n ddatblygydd llawn-stwc hunanddysgu.",
-    "q5": "A allaf fod yn westai ar eich podcast?",
-    "a5": "Rwy'n bob amser yn chwilio i siarad gyda sefydlwyr, buddsodwyr, ac adeiladwyr diddorol. Cysylltwch trwy e-bost yn [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) gyda ychydig amdanoch chi a beth yr hoffech chi i drafod."
+    "a4": "Rwy'n gweithio'n bennaf gyda TypeScript, React, Next.js, a thechnolegau blockchain. Rwy'n ddatblygydd llawn-stwc hunanddysgu."
   },
   "FilmsPage": {
     "loading": "Llwytho...",

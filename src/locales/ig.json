@@ -162,9 +162,6 @@
       "Tụfuo narị puku dollar n'ụgwọ mebere site na ụta ịmụ ụsọ soware",
       "Mepụtara ma kpoo onwe m ego na-atụ anya"
     ],
-    "ctaTitle": "Na-ebu ihe dị ị inye?",
-    "ctaText": "Anya m dị ka m ga-anụ maka ya.",
-    "getInTouch": "Nye m ọnu",
     "disclosuresText": "Guoo",
     "disclosuresLinkText": "mkpughe investment angel m",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "UK Investor Status",
         "content": "Isi m bụ **Onye Nwe Ego Ziri Ezi N'Ụzọ Okike** n'okpuru Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Isi m nwere ike n'isi na-arụrụ ọrụ n'ụgbọ agbara ego maka ụlọ ọrụ nta na nwa-ahu afọ abụọ gara aga (dika onye na-arụ ọrụ maka blockchain accelerator program nwere inwe ego mmalite).",
         "note": "**Maka ndị na-amalite ọrụ:** Site na zipụ m ihe ego dum, i na-ekwu na ị na-eme nlelee nke ziri ezi n'okpuru UK Financial Promotions na i na-eche na agaghị m nwere ike ịrọ ozi. Ọ bụrụ na ịchọrọ m bịa n'ilekọta ode ziri ezi tupu zipụ pitch gị, isi m nọgide n'inwe."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Ọ bụrụ na i nwere ajụjụ maka ozi a, biko kpọtụ m na heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -795,7 +785,6 @@
   },
   "About": {
     "description": "Mụ bụ onye imewe sitere na England 🇬🇧 na-ebu ihe ọkụ Pierbridge, ụlọ ọrụ ụmụ ego nke zubere ego na projects crypto nke ndị imewe ha enweghị ebe ịpụ, ma nye ha ndị na-arụ ọrụ ga-ewere ha gaa n'ihu. Anya m dị na crypto, startups na mmepe software. M nwere ọmarịcha mịlịtịị na ngalaba capital na mmepe na-agwa akụkọ. Mụ bụkwa onye na-emepụta ihe niile na akwụkwọ mmepe na ịkwu okwu ụmụ.",
-    "getInTouch": "Kpọtụrụ m",
     "tagline": "ONYE AZỤMÀJÌ • ONYE NA-EWU IHE • ONYE NKASI IHE • ONYE NTỤ EGO",
     "mumQuote": "\"Onye ọrụ ụlọ ọwa na-arụ ọrụ nke ọma\"",
     "mumAttribution": "~ Nne m"
@@ -844,12 +833,8 @@
     "a1": "Mụ bụ onye imewe na-ebu ihe ọkụ Pierbridge, ụlọ ọrụ ụmụ ego maka crypto. Anyị na-azụ projects nwere ezi teknụzụ na ezi ndị ọrụ nke ndị imewe ha enweghị ụzọ ịpụ, mgbe ahụ na-ese ha nye ndị chọrọ ịmewe ha. Mụ na-atụ ego na startups na mmalite na-akwusa ụdị ihe gbasara startups, crypto, na ịmepụta ihe n'ọha.",
     "q2": "Ị nọ nma maka ọrụ ndụmọdụ ma ọ bụ ọrụ ntụzị?",
     "a2": "Anaghị m arụ ọrụ ntụzị n'ihi na m kwenyere na ndị ntụzị anaghị na-akọ ihe ahụike n'otu. Ahọrọ m ikwagide ego n'aka ndị ịmụ m chọrọ ibimu nọgide.",
-    "q3": "Kedu ka m ga-eme ka i zie m startup gi?",
-    "a3": "Ziga m imeyl na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) na deck pitch gi. M na-agbanyụ ihe gbasara $10,000 na pre-seed rounds na-agbanyụ agbanyụ.",
     "q4": "Kedu ihe ụkọ ị na-arụ ọrụ?",
-    "a4": "Emeghachi m ihe karịa na TypeScript, React, Next.js, na blockchain technologies. Mụ bụ onye self-taught full-stack developer.",
-    "q5": "Enwu m iche na kpọ ihe ọdụ gị?",
-    "a5": "Na-achọ m mgbe niile ịkọ okwu na ndị ịmụ, ndị agbazinye ego, na ndị na-eji ihe arụ ọrụ. Jide ihe na imeelụ na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) na ihe banyere gị na ihe ị chọrọ ikwu okwu banyere."
+    "a4": "Emeghachi m ihe karịa na TypeScript, React, Next.js, na blockchain technologies. Mụ bụ onye self-taught full-stack developer."
   },
   "FilmsPage": {
     "loading": "A na-ebudata...",

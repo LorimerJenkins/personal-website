@@ -163,9 +163,6 @@
       "Perdi literalmente milhares de dólares em taxas de erros descuidados usando software incorreto",
       "Desenvolvi e perdi meu ego pessoal"
     ],
-    "ctaTitle": "Construindo algo interessante?",
-    "ctaText": "Adoraria ouvir falar sobre isso.",
-    "getInTouch": "Apresente-se a mim",
     "disclosuresText": "Leia minha",
     "disclosuresLinkText": "divulgações de angel investing",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Status de Investidor do Reino Unido",
         "content": "Sou um **Investidor Sofisticado Autocertificado** sob a Lei de Serviços Financeiros e Mercados de 2000 (Ordem de Promoção Financeira) 2005. Qualfico-me com base em ter trabalhado em capacidade profissional no fornecimento de financiamento para pequenas e médias empresas nos últimos dois anos (como contratado para programas acelerados de blockchain envolvendo investimento em estágio inicial).",
         "note": "**Para Fundadores:** Ao compartilhar materiais de investimento comigo, você confirma que realizou verificações apropriadas sob o regime de Promoções Financeiras do Reino Unido e razoavelmente acredita que sou elegível para receber tais comunicações. Se você precisar que eu assine um formulário de autocertificação antes de compartilhar seu pitch, fico feliz em fazer isso."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Se você tiver dúvidas sobre estas divulgações, entre em contato comigo em heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Sou um fundador da Inglaterra 🇬🇧 construindo a Pierbridge, uma empresa de private equity que compra projetos cripto cujos fundadores não tinham para onde sair, e os entrega a operadores que os levarão adiante. Tenho interesse em cripto, startups e desenvolvimento de software. Tenho formação em capital de risco e atuação. Também sou um desenvolvedor full-stack e criador de conteúdo.",
-    "getInTouch": "Entre em contato",
     "tagline": "EMPREENDEDOR • CONSTRUTOR • CRIADOR • INVESTIDOR",
     "mumQuote": "\"Sr. homem de negócios profissional\"",
     "mumAttribution": "~ minha Mãe"
@@ -852,12 +841,8 @@
     "a1": "Sou um fundador construindo a Pierbridge, uma empresa de private equity para cripto. Compramos projetos com tecnologia real e usuários reais cujos fundadores não têm saída, depois os colocamos em operadores que querem gerenciá-los. Também invisto como anjo em startups em estágio inicial e crio conteúdo sobre startups, cripto e construção em público.",
     "q2": "Você está disponível para trabalho de consultoria ou assessoria?",
     "a2": "Não faço trabalho de assessoria pois acredito que assessores muitas vezes não estão alinhados. Prefiro fazer investimentos anjo em fundadores que quero ajudar a construir diretamente.",
-    "q3": "Como posso apresentar minha startup para você?",
-    "a3": "Envie-me um email em [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) com seu pitch deck. Normalmente invisto até $10.000 em rodadas pré-seed.",
     "q4": "Quais tecnologias você trabalha?",
-    "a4": "Trabalho principalmente com TypeScript, React, Next.js e tecnologias blockchain. Sou um desenvolvedor full-stack autodidata.",
-    "q5": "Posso ser convidado no seu podcast?",
-    "a5": "Estou sempre procurando conversar com fundadores, investidores e construtores interessantes. Entre em contato por email em [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) com um pouco sobre você e o que gostaria de discutir."
+    "a4": "Trabalho principalmente com TypeScript, React, Next.js e tecnologias blockchain. Sou um desenvolvedor full-stack autodidata."
   },
   "FilmsPage": {
     "loading": "Carregando...",

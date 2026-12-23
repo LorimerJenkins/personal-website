@@ -70,7 +70,6 @@
     "notYet": "Not yet",
     "bornHere": "Born here"
   },
-
   "FilmsPage": {
     "loading": "Loading...",
     "title": "Films & TV",
@@ -344,7 +343,6 @@
     "description": "Join me for deep conversations with founders, investors, and builders in the startup ecosystem. I explore the stories behind the projects, the lessons learned, and the future of various technologies.",
     "listenOn": "Listen on"
   },
-
   "LatestInvestments": {
     "investmentsTitle": "Angel Investments",
     "viewPortfolio": "View portfolio"
@@ -359,12 +357,10 @@
   },
   "About": {
     "description": "I'm a founder from England 🇬🇧 building Pierbridge, a private equity firm that buys crypto projects whose founders had nowhere to exit, and hands them to operators who'll take them further. I'm interested in crypto, startups and software development. I have a background in venture capital and acting. I'm also a full-stack developer and content creator.",
-    "getInTouch": "Get in touch",
     "tagline": "ENTREPRENEUR • BUILDER • CREATOR • INVESTOR",
     "mumQuote": "\"Mr professional businessman\"",
     "mumAttribution": "~ my Mum"
   },
-
   "ChessPage": {
     "loading": "Loading...",
     "title": "Chess",
@@ -444,12 +440,8 @@
     "a1": "I'm a founder building Pierbridge, a private equity firm for crypto. We buy projects with real technology and real users whose founders have no way out, then spin them out to operators who want to run them. I also angel invest in early-stage startups and create content about startups, crypto, and building in public.",
     "q2": "Are you available for consulting or advisory work?",
     "a2": "I don't do advisory work as I believe advisors are often misaligned. I prefer to angel invest in founders I want to help build with directly.",
-    "q3": "How can I pitch you my startup?",
-    "a3": "Send me an email at [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) with your pitch deck. I typically invest up to $10,000 in pre-seed rounds.",
     "q4": "What technologies do you work with?",
-    "a4": "I primarily work with TypeScript, React, Next.js, and blockchain technologies. I'm a self-taught full-stack developer.",
-    "q5": "Can I be a guest on your podcast?",
-    "a5": "I'm always looking to speak with interesting founders, investors, and builders. Reach out via email at [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) with a bit about yourself and what you'd like to discuss."
+    "a4": "I primarily work with TypeScript, React, Next.js, and blockchain technologies. I'm a self-taught full-stack developer."
   },
   "TimelineContent": {
     "experienceJourney": "Experience my story",
@@ -595,9 +587,6 @@
       "Lost literally thousands of dollars to fees from careless mistakes using incorrect software",
       "Developed and lost having a personal ego"
     ],
-    "ctaTitle": "Building something interesting?",
-    "ctaText": "I'd love to hear about it.",
-    "getInTouch": "Pitch me",
     "disclosuresText": "Read my",
     "disclosuresLinkText": "angel investing disclosures",
     "portfolioTitle": "The Sqaud",
@@ -740,13 +729,6 @@
         "title": "UK Investor Status",
         "content": "I am a **Self-Certified Sophisticated Investor** under the Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. I qualify on the basis of having worked in a professional capacity in the provision of finance for small and medium enterprises within the past two years (as a contractor for blockchain accelerator programs involving early-stage investment).",
         "note": "**For Founders:** By sharing investment materials with me, you confirm that you have conducted appropriate checks under the UK Financial Promotions regime and reasonably believe I am eligible to receive such communications. If you need me to sign a self-certification form before sharing your pitch, I'm happy to do so."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "If you have any questions about these disclosures, please contact me at heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -1130,7 +1112,6 @@
     "title": "Writing",
     "subtitle": "My thoughts and essays"
   },
-
   "BookshelfPage": {
     "loading": "Loading...",
     "title": "Bookshelf",

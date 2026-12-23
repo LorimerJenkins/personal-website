@@ -321,20 +321,6 @@ function Angel() {
           </ul>
         </section>
 
-        {/* CTA Section */}
-        <section className={styles.ctaSection}>
-          <h2 className={styles.ctaTitle}>{t("ctaTitle")}</h2>
-          <p className={styles.ctaText}>{t("ctaText")}</p>
-
-          <a
-            href="mailto:heylorimerjenkins@gmail.com"
-            target="_blank"
-            className={styles.ctaButton}
-          >
-            {t("getInTouch")}
-          </a>
-        </section>
-
         {/* Disclosures Link */}
         <section className={styles.disclosuresLink}>
           <p>

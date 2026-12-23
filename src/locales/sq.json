@@ -163,9 +163,6 @@
       "Humbja të shumta nga tarifa për gabime makabre duke përdorur software të gabuar",
       "Zhvillova dhe humba egon personal"
     ],
-    "ctaTitle": "Ndërtim diçka interesante?",
-    "ctaText": "Do të doja të dëgjoj për atë.",
-    "getInTouch": "Më prezanto",
     "disclosuresText": "Lexo miun",
     "disclosuresLinkText": "zbulimet e investimit angel",
     "portfolioTitle": "Skuadra",
@@ -330,13 +327,6 @@
         "title": "Statusi i Investitorit në Mbretërinë e Bashkuar",
         "content": "Unë jam një **Investitor i Sofistikuar i Vetë-Certifikuar** nën Ligjin e Shërbimeve Financiare dhe Tregjeve 2000 (Urdhri i Promovimit Financiar) 2005. Unë kualifikohem në bazën e faktit se kam punuar në kapacitet profesional në dhënien e financës për ndërmarrjet e vogla dhe të mesme brenda dy viteve të fundit (si kontraktues për programet përshpejtuese të blockchain-it që përfshijnë investim në fazën e hershme).",
         "note": "**Për Fondues:** Duke ndarë materialet e investimit me mua, ju konfirmoni se keni bërë kontrolle të përshtatshme nën regjimin e Promovimit Financiar të Mbretërisë së Bashkuar dhe arsyetimisht besoni se unë jam i denjë për të marrë komunikime të tilla. Nëse keni nevojë që unë nënshkruaj një formular vetë-sertifikimi përpara se të ndani pitch-in tuaj, unë jam i lumtur të bëj kështu."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Nëse keni pyetje në lidhje me këto zbulime, ju lutemi kontaktojmë në heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Jam një founder nga Anglia 🇬🇧 që po ndërtoj Pierbridge, një firmë private equity që blen projekte crypto, bazuesit e të cilave nuk kishin ku të dilnin, dhe ua jap atyre operatorëve që do t'i çojnë më tej. Më interesojnë crypto, startupt dhe zhvillimi i softuerit. Kam përvojë në kapitalin rizik dhe në aktin. Jam gjithashtu një zhvillues full-stack dhe krijues përmbajtjeje.",
-    "getInTouch": "Kontakto",
     "tagline": "SIPËRMARRËS • NDËRTUES • KRIJUES • INVESTITOR",
     "mumQuote": "\"Zotëri i përvojës në biznes\"",
     "mumAttribution": "~ nëna ime"
@@ -852,12 +841,8 @@
     "a1": "Jam një founder që po ndërtoj Pierbridge, një firmë private equity për crypto. Ne blemë projekte me teknologji të vërtetë dhe përdorues të vërtetë, bazuesit e të cilave nuk kanë rrugë përpara, pastaj i spinojmë ato për të operatorëve që dëshirojnë t'i drejtojnë. Gjithashtu bëj investime angel në startupt në fazat e hershme dhe krijoj përmbajtje mbi startupt, crypto dhe ndërtimin në publik.",
     "q2": "A jeni i disponueshëm për punë konsultimi ose këshillimi?",
     "a2": "Nuk bëj punë këshillimi pasi besoj se këshilltarët shpesh janë keq të lidhur. Më pëlqen të investoj si angel në founders me të cilët dua të ndërtoj drejtpërdrejt.",
-    "q3": "Si mund t'ju paraqes startup-in tim?",
-    "a3": "Dërgojini një email në [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) me dokumentin tuaj të prezantimit. Zakonisht investoj deri në $10,000 në raunde para-farës.",
     "q4": "Cilat teknologji përdorni ju?",
-    "a4": "Punoj kryesisht me TypeScript, React, Next.js, dhe teknologji blockchain. Jam një zhvillues full-stack i vetëmësuar.",
-    "q5": "A mund të jem një mysafir në podcastin tuaj?",
-    "a5": "Unë gjithmonë kërkoja të flas me founders, investorë dhe builders interesantë. Kontaktomë përmes emailit në [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) me pak për veten tuaj dhe atë që do të donit të diskutonim."
+    "a4": "Punoj kryesisht me TypeScript, React, Next.js, dhe teknologji blockchain. Jam një zhvillues full-stack i vetëmësuar."
   },
   "FilmsPage": {
     "loading": "Po ngarkohet...",

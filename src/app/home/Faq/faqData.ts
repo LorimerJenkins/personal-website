@@ -13,15 +13,7 @@ export const faqItems: FAQItem[] = [
     answerKey: "a2",
   },
   {
-    questionKey: "q3",
-    answerKey: "a3",
-  },
-  {
     questionKey: "q4",
     answerKey: "a4",
-  },
-  {
-    questionKey: "q5",
-    answerKey: "a5",
   },
 ];

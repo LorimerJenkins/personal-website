@@ -163,9 +163,6 @@
       "Pazaudēju burtiskāli tūkstošus dolāru maksu neuzmanības kļūdu dēļ, izmantojot nepareizu programmatūru",
       "Attīstīju un zaudēju personīgo ego"
     ],
-    "ctaTitle": "Veidojat kaut ko interesantu?",
-    "ctaText": "Es ar prieku to dzirdētu.",
-    "getInTouch": "Paņemt mani",
     "disclosuresText": "Izlasi manu",
     "disclosuresLinkText": "enģeļu investīciju izpauž",
     "portfolioTitle": "Komanda",
@@ -330,13 +327,6 @@
         "title": "UK Investora statuss",
         "content": "Es esmu **Pašapstiprinājies Sarežģīts Investors** saskaņā ar Finanšu pakalpojumu un tirgu likuma 2000 (Finanšu veicināšana) Kārtībā 2005. Es kvalificējos, balstoties uz profesionālā statusā darbošanos finanšu nodrošināšanā maziem un vidējiem uzņēmumiem pēdējo divu gadu laikā (kā līgumslēdzējs blockchain akseleratora programmās, kas ietver agrīnā stadija investīcijas).",
         "note": "**Dibinātājiem:** Dalādinot ieguldījumu materiālus ar mani, jūs apstiprināt, ka esat veicis atbilstošus pārbaudes saskaņā ar Apvienotā Karalistes Finanšu Veicināšanas režīmu un pamatoti domājat, ka es esmu tiesīgs saņemt šādus paziņojumus. Ja pirms sava uzrunas dalīšanās man ir nepieciešams parakstīt pašapstiprinājuma veidlapu, es labprāt to darīšu."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Ja jums ir jautājumi par šiem izklāstiem, lūdzu, sazinieties ar mani heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Esmu dibinātājs no Anglijas 🇬🇧, kurš veidoju Pierbridge - privātā kapitāla firmu, kas iegādājas kriptovalūtu projektus, kuru dibinātājiem nebija kur izkļūt, un nododam tos operatoriem, kas tos virzīs tālāk. Mani interesē kriptovalūta, uzņēmējdarbība un programmatūras izstrāde. Man ir pieredze riskanta kapitāla finansēšanā un aktierspēlē. Esmu arī pilnsteka izstrādātājs un satura veidotājs.",
-    "getInTouch": "Sazinies ar mani",
     "tagline": "UZŅĒMĒJS • VEIDOTĀJS • RADĪTĀJS • INVESTORS",
     "mumQuote": "\"Kungs profesionāls uzņēmējs\"",
     "mumAttribution": "~ mana Māte"
@@ -852,12 +841,8 @@
     "a1": "Esmu dibinātājs, kas veidoju Pierbridge - privātā kapitāla firmu kriptovalūtai. Mēs iegādājamies projektus ar reālu tehnoloģiju un reāliem lietotājiem, kuru dibinātājiem nav izejas, un tad tos pārnešam operatoriem, kas tos vēlas vadīt. Es arī sākotnēji investēju agrīnā stadijā esošos startupus un veidoju saturu par startupiem, kriptovalūtu un publiskā veidošanu.",
     "q2": "Vai jūs esat pieejams konsultāciju vai padomdevēja darbam?",
     "a2": "Es nedarītu padomdevēja darbu, jo uzskatīu, ka padodvēji bieži vien nav vienā virzienā orientēti. Es labāk vēlos veikt eņģeļa investīcijas dibinātājos, ar kuriem gribu tiešā veidā kopīgi veidot.",
-    "q3": "Kā es varu jums iepazīstināt ar savu startupu?",
-    "a3": "Nosūtiet man e-pastu uz [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) ar jūsu investīciju prezentāciju. Es parasti investēju līdz $10,000 pirmssēkļu kārtās.",
     "q4": "Kādas tehnoloģijas jūs izmantojat?",
-    "a4": "Galvenokārt strādāju ar TypeScript, React, Next.js un blokķēdes tehnoloģijām. Esmu pašmācīts pilna steka izstrādātājs.",
-    "q5": "Vai es varu būt viesis jūsu podkāstā?",
-    "a5": "Es vienmēr meklēju interesantus dibinātājus, investorus un veidotājus, ar kuriem runāt. Sazinieties pa e-pastu uz [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) ar informāciju par sevi un to, ko jūs vēlētos apspriest."
+    "a4": "Galvenokārt strādāju ar TypeScript, React, Next.js un blokķēdes tehnoloģijām. Esmu pašmācīts pilna steka izstrādātājs."
   },
   "FilmsPage": {
     "loading": "Ielādējas...",

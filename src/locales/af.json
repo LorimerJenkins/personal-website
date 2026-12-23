@@ -162,9 +162,6 @@
       "Verloor letterlik duisende dollars aan fooie uit onverskoonde foute deur verkeerde sagteware te gebruik",
       "Ontwikkel en verloor persoonlike ego gehad"
     ],
-    "ctaTitle": "Bou jy iets interessants?",
-    "ctaText": "Ek wil graag daarvan hoor.",
-    "getInTouch": "Toonspring my",
     "disclosuresText": "Lees my",
     "disclosuresLinkText": "engel-beleggings-openbaarmakings",
     "portfolioTitle": "The Sqaud",
@@ -327,13 +324,6 @@
         "title": "VK Beleggersstatus",
         "content": "Ek is 'n **Self-Certified Sophisticated Investor** onder die Wet op Finansiële Dienste en Markte 2000 (Finansiële Promosie) Bevel 2005. Ek kwalifiseer op grond van dat ek in 'n professionele hoedanigheid in die voorsiening van finansies vir klein en medium-grootte ondernemings in die afgelope twee jaar gewerk het (as 'n kontrakteur vir blockchain-versnellingsprogramme wat vroeë-stadiumsbelegging behels).",
         "note": "**Vir Grondleggers:** Deur investeringsmateriaal met my te deel, bevestig u dat u toepaslike kontroles onder die VK Finansiële Promosieregime uitgevoer het en redelikerwys glo dat ek geskik is om sulke kommunikasies te ontvang. As u wil hê ek teken 'n self-sertifiserings vorm voor voordat u u toonstellingspresentasie deel, sal ek graag doen."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "As u enige vrae oor hierdie openbarings het, neem asseblief kontak met my by heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -793,7 +783,6 @@
   },
   "About": {
     "description": "Ek is 'n stigter uit Engeland 🇬🇧 wat Pierbridge bou, 'n private equity-firma wat kripto-projekte koop waarvan die stigters nêrens kon uitgaan nie, en dit aan operateurs gee wat hulle verder sal neem. Ek het belangstelling in kripto, startups en sagtewareontwikkeling. Ek het 'n agtergrond in venture capital en aktering. Ek is ook 'n volledige stack-ontwikkelaar en inhoudskepper.",
-    "getInTouch": "Kontak my",
     "tagline": "ENTREPRENEUR • BOUWER • SKEPPER • BELEGGER",
     "mumQuote": "\"Mnr professionele sakeman\"",
     "mumAttribution": "~ my Ma"
@@ -842,12 +831,8 @@
     "a1": "Ek is 'n stigter wat Pierbridge bou, 'n private equity-firma vir kripto. Ons koop projekte met werklike tegnologie en werklike gebruikers waarvan die stigters geen uitweg het nie, en spin hulle dan uit na operateurs wat hulle wil bestuur. Ek belê ook as 'n engel in vroeë-stadium startups en skep inhoud oor startups, kripto en publieke bou.",
     "q2": "Is jy beskikbaar vir konsultasie- of advieswerk?",
     "a2": "Ek doen geen advieswerk nie aangesien ek glo dat adviseurs dikwels misaligneer is. Ek verkies om as engel in stigters te belegg met wie ek direk wil saamwerk.",
-    "q3": "Hoe kan ek my startup aan jou pitch?",
-    "a3": "Stuur my 'n e-pos na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) met jou pitch deck. Ek belê tipies tot $10,000 in pre-seed rondes.",
     "q4": "Watter tegnologieë werk jy mee?",
-    "a4": "Ek werk hoofsaaklik met TypeScript, React, Next.js en blockchain-tegnologieë. Ek is 'n self-onderrig volledige stack-ontwikkelaar.",
-    "q5": "Kan ek 'n gasspreker op jou podcast wees?",
-    "a5": "Ek soek altyd na interessante stigters, beleggers, en buiers om mee te praat. Bereik my per e-pos op [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) met 'n bietjie oor jouself en wat jy wil bespreek."
+    "a4": "Ek werk hoofsaaklik met TypeScript, React, Next.js en blockchain-tegnologieë. Ek is 'n self-onderrig volledige stack-ontwikkelaar."
   },
   "FilmsPage": {
     "loading": "Laai tans...",

@@ -162,9 +162,6 @@
       "Kaotasin otseselt tuhandeid dollareid tasudele hoolimatute vigade tõttu vale tarkvara kasutamisel",
       "Arendasin välja ja kaotasin isikliku egoistlikkuse"
     ],
-    "ctaTitle": "Ehita midagi huvitavat?",
-    "ctaText": "Mulle meeldiks sellest kuulda.",
-    "getInTouch": "Pitshi mulle",
     "disclosuresText": "Loe minu",
     "disclosuresLinkText": "angel investeerimise avalikustamised",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "Ühendkuningriigi investori staatus",
         "content": "Olen **eneseregulatsiooniga sofistikeeritud investor** vastavalt Finantsteenuste ja turgude seaduse 2000. aastale (Finantspromotsioon) määruse 2005. aastale. Valisin kvalifikatsiooni alusel, et olen viimasel kahel aastal töötanud professionaalsel alustel väike- ja keskmiste ettevõtete finantseerimisel (blokeerijaakselleraatori programmi alltöövõtjana, mis hõlmab varajase etapi investeeringute).",
         "note": "**Asutajatele:** Investeeringu materjalide jagamine minuga, teate, et olete viinud sobivad kontrollid Ühendkuningriigi finantspromotsioonireżiimi alusel ja te on mõistlikult uskunud, et ma olen õigustatud saada selliseid teadeandeid. Kui teil on vaja, et ma allkirjastan eneseserifitseerimisvormi enne oma pitši jagamist, siis ma tegin seda hea meelega."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Kui teil on küsimusi nende avalikustamiste kohta, võtke minuga ühendust aadressil heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -802,7 +792,6 @@
   },
   "About": {
     "description": "Olen England'ist pärit asutaja 🇬🇧, kelle Pierbridge on erakapitalifond, mis ostab krüptorojekte, mille asutajatel polnud väljumiskoha, ja edastab need operaatoritele, kes neid edasi viivad. Mind huvitavad krüpto, startupid ja tarkvaraarendus. Mul on tausta riskikapitalist ja näitlejana. Olen ka täisStacki arendaja ja sisuloodeja.",
-    "getInTouch": "Võta ühendust",
     "tagline": "ETTEVÕTJA • EHITAJA • LOOJA • INVESTOR",
     "mumQuote": "\"Härra professionaalne ärimees\"",
     "mumAttribution": "~ minu ema"
@@ -851,12 +840,8 @@
     "a1": "Olen asutaja, kes ehitab Pierbridge'i, krüptofondi erakapitali fonda. Ostame projekte tõelise tehnoloogia ja tõeliste kasutajatega, kelle asutajatel puudub väljumisviis, seejärel keerake need operaatoritele, kes neid hallata soovivad. Samuti investeerin inglite kapitaliga varajases staadiumis olevatesse startuppidesse ja loob sisu startuppide, krüpto ja avalikul ehitamise kohta.",
     "q2": "Kas olete konsultatsiooni või nõuandetöö jaoks saadaval?",
     "a2": "Nõuandetöid ei tee, kuna usun, et nõuandjad on sageli valesti joondatud. Eelistada asemel investeerida otse soovitud asutajatesse, kellega tahaksin ehitada.",
-    "q3": "Kuidas saaksin ma teile oma startupit esitada?",
-    "a3": "Saatke mulle e-kiri aadressil [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) koos oma pitchiga. Tavaliselt investeerin kuni 10 000 dollarit pre-seed voorustesse.",
     "q4": "Milliste tehnoloogiatega te töötate?",
-    "a4": "Töötasin peamiselt TypeScriptiga, Reactiga, Next.js-iga ja plokiahela tehnoloogiatega. Olen iseseisev täiskoormuse arendaja.",
-    "q5": "Kas võin olla külaline teie podcastis?",
-    "a5": "Alati otsib huvitavate asutajate, investorite ja ehitajatega rääkida. Pöörduge e-postiga aadressile [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) pisut enda kohta ja sellest, mida tahaksite arutada."
+    "a4": "Töötasin peamiselt TypeScriptiga, Reactiga, Next.js-iga ja plokiahela tehnoloogiatega. Olen iseseisev täiskoormuse arendaja."
   },
   "FilmsPage": {
     "loading": "Laadimise käigus...",

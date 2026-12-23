@@ -163,9 +163,6 @@
       "Tapaði bókstaflega þúsundum dollara fyrir gjöld vegna vanfarklegra mistaka með röngum hugbúnaði",
       "Þróuð og tapaði persónulegu standhæfni"
     ],
-    "ctaTitle": "Að byggja eitthvað áhugavert?",
-    "ctaText": "Mér væru gaman að heyra um það.",
-    "getInTouch": "Æta mig",
     "disclosuresText": "Lestu mína",
     "disclosuresLinkText": "engla fjárfestingarupplýsingagjöf",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Staða fjárfesta í Bretlandi",
         "content": "Ég er **sjálfvottaður glöggur fjárfestir** samkvæmt Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Ég uppfylli skilyrðin á grundvelli þess að hafa starfað í faglegri getu við framboð á fjármálum fyrir lítil og meðalstór fyrirtæki undanfarin tvö ár (sem verktaki fyrir blockchain-hröðlun sem felur í sér fjárfestingu á snemma stigi).",
         "note": "**Fyrir stofnendur:** Með því að deila fjárfestingarefni með mér staðfestir þú að þú hafir framkvæmt viðeigandi athugun samkvæmt stjórnun um fjármálakynningamál í Bretlandi og skynsamlega trúa því að ég sé gjaldgengur til að taka á móti slíkum samskiptum. Ef þú vilt að ég skrifi undir sjálfsvotunarform áður en þú deilir pitchi þínu, þá er ég glöð til að gera það."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Ef þú hefur einhverjar spurningar um þessa upplýsingagjöf, sendu mér tölvupóst á heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Ég er stofnandi frá Englandi 🇬🇧 sem byggir Pierbridge, einkahlutabréfafyrirtæki sem kaupir dulritunarverkefni þar sem stofnendur áttu engan leið til að hætta við, og framselur þau rekstraraðilum sem munu taka þau lengra. Mig langar til dulritunar, sprotafyrirtækja og hugbúnaðarþróunar. Ég hef bakgrunn í áhættufjármagni og leiklistum. Ég er einnig full-stack forritari og efnisframleiðandi.",
-    "getInTouch": "Hafðu samband",
     "tagline": "FRUMKVÖÐULL • BYGGJARI • SKAPARI • FJÁRFESTIR",
     "mumQuote": "\"Herra faglegur viðskiptamaður\"",
     "mumAttribution": "~ mamma mín"
@@ -852,12 +841,8 @@
     "a1": "Ég er stofnandi sem byggir Pierbridge, einkahlutabréfafyrirtæki fyrir dulritun. Við kaupum verkefni með raunverulegri tækni og raunverulegum notendum þar sem stofnendur hafa engan leið út, og snúum þeim síðan til rekstraraðila sem vilja reka þau. Ég fjárfesti einnig sem engill í sprotafyrirtækjum á frumstigi og búin til efni um sprotafyrirtæki, dulritun og byggingu opinberlega.",
     "q2": "Ertu til staðar fyrir ráðgjöf eða ráðgefandi vinnu?",
     "a2": "Ég geri ekki ráðgefandi vinnu þar sem ég held að ráðgjafar séu oft illa samræmdir. Ég vilji fremur fjárfesta sem engill í stofnendum sem ég vil hjálpa til við að byggja með beint.",
-    "q3": "Hvernig get ég kynnt fyrir þér sprotafyrirtæki mitt?",
-    "a3": "Sendu mér tölvupóst á [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) með þinni kynningargögnum. Ég fjárfesti venjulega allt að $10.000 í fyrir-fræ lotum.",
     "q4": "Hvaða tækni vinnur þú með?",
-    "a4": "Ég vinn fyrst og fremst með TypeScript, React, Next.js og blockchain tækni. Ég er sjálfskenndur fullstack forritari.",
-    "q5": "Get ég verið gestur á podcast þínum?",
-    "a5": "Ég leita alltaf til þess að tala við áhugaverða stofnendur, fjárfesta og byggja. Sendu á mig tölvupóst á [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) með smá um þig og hvað þú vilt ræða."
+    "a4": "Ég vinn fyrst og fremst með TypeScript, React, Next.js og blockchain tækni. Ég er sjálfskenndur fullstack forritari."
   },
   "FilmsPage": {
     "loading": "Hleð...",

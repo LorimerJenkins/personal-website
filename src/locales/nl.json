@@ -163,9 +163,6 @@
       "Letterlijk duizenden dollars verloren aan kosten door onvoorzichtige fouten met onjuiste software",
       "Een persoonlijk ego ontwikkeld en daarna verloren"
     ],
-    "ctaTitle": "Bouw je iets interessants?",
-    "ctaText": "Ik hoor het graag.",
-    "getInTouch": "Pitch me",
     "disclosuresText": "Lees mijn",
     "disclosuresLinkText": "angel beleggingsopenbaarmakingen",
     "portfolioTitle": "Het Team",
@@ -330,13 +327,6 @@
         "title": "Status als UK-belegger",
         "content": "Ik ben een **zelfgecertificeerde geavanceerde belegger** onder de Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Ik kom hiervoor in aanmerking op basis van het feit dat ik in de afgelopen twee jaar op professionele basis bij de verstrekking van financiering voor kleine en middelgrote ondernemingen betrokken ben geweest (als contractant voor blockchain-acceleratorprogramma's met vroeg-stadium beleggingen).",
         "note": "**Voor oprichters:** Door investeringsmaterialen met mij te delen, bevestig je dat je passende controles onder het UK Financial Promotions-regime hebt uitgevoerd en redelijkerwijs gelooft dat ik geschikt ben om dergelijke communicatie te ontvangen. Als je wilt dat ik een zelfcertificeringsformulier onderteken voordat je je pitch deelt, doe ik dat graag."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Heb je vragen over deze mededelingen, neem dan contact met mij op via heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Ik ben een oprichter uit Engeland 🇬🇧 die Pierbridge bouw, een private equity bedrijf dat crypto-projecten koopt waarvan de oprichters nergens kunnen uitstappen, en ze overdraagt aan operators die ze verder zullen brengen. Ik ben geïnteresseerd in crypto, startups en softwareontwikkeling. Ik heb een achtergrond in venture capital en acteerwerk. Ik ben ook een full-stack developer en content creator.",
-    "getInTouch": "Neem contact op",
     "tagline": "ONDERNEMER • BOUWER • SCHEPPER • INVESTEERDER",
     "mumQuote": "\"Mr professionele zakenman\"",
     "mumAttribution": "~ mijn Moeder"
@@ -852,12 +841,8 @@
     "a1": "Ik ben een oprichter die Pierbridge bouw, een private equity bedrijf voor crypto. We kopen projecten met echte technologie en echte gebruikers waarvan de oprichters geen uitweg hebben, en zetten ze uit naar operators die ze willen runnen. Ik investeer ook als angel in early-stage startups en maak content over startups, crypto en bouwen in het openbaar.",
     "q2": "Ben je beschikbaar voor advieswerkzaamheden?",
     "a2": "Ik doe geen adviseurwerk omdat ik denk dat adviseurs vaak niet goed zijn uitgelijnd. Ik geef liever direct als business angel in oprichters waarin ik wil investeren en mee wil bouwen.",
-    "q3": "Hoe kan ik mijn startup aan jou pitchen?",
-    "a3": "Stuur me een e-mail naar [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) met je pitch deck. Ik investeer doorgaans tot $10.000 in pre-seed rondes.",
     "q4": "Welke technologieën gebruik je?",
-    "a4": "Ik werk voornamelijk met TypeScript, React, Next.js en blockchain-technologieën. Ik ben een zelfgeleerde full-stack developer.",
-    "q5": "Kan ik als gast in je podcast verschijnen?",
-    "a5": "Ik ben altijd op zoek naar interessante oprichters, investeerders en bouwers om mee te spreken. Neem contact op via e-mail op [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) met wat informatie over jezelf en wat je zou willen bespreken."
+    "a4": "Ik werk voornamelijk met TypeScript, React, Next.js en blockchain-technologieën. Ik ben een zelfgeleerde full-stack developer."
   },
   "FilmsPage": {
     "loading": "Laden...",

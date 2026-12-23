@@ -162,9 +162,6 @@
       "Waxaan lumay dhamaadka kumanyadaha oo dolaarka ah waxa ka dhacdee khaladka khadhaadhe oo isticmaalaya software aan sax ahayn",
       "Waxaan horudhac u yeeshay oo lumay qof gaar ah oo dan ku leh"
     ],
-    "ctaTitle": "Building something interesting?",
-    "ctaText": "Waxaan jeclan yahay in ay buugga.",
-    "getInTouch": "Pitch me",
     "disclosuresText": "Akhriso",
     "disclosuresLinkText": "angel investing disclosures",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "UK Maalgashadeyaal Halka",
         "content": "Waxaan ah **Self-Certified Sophisticated Investor** oo lagu qeybgaleeyay Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Waxaan kula tallooga yahay isagoo lagu shaaca leh hawlwadda jidh-buuxa ee bixinta finance ee shirkaha yar yar iyo dhexe ee labada sanadeedii ee la soo dhaafay (oo ah contractor blockchainaccelerator programs ay ku jiraan hadii intaas oo kale maalgashada).",
         "note": "**Founders-na:** Si aad isku dir maalgashada alaabta, waxaad beegsan tahay aad seegaan hay'ad ku habsami ah midawga financial promotions iyo iska warran si sax iyo sa ah waxaad heeshanta. Hadii aad i u baahdan yihiin self-certification form iska hor kaxaynta pitch-kaaga, waxaan iska warran qablinka."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Haddii ay leedahay su'aalaha faahfaahin yar yar, fadlan iska xiriir heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -796,7 +786,6 @@
   },
   "About": {
     "description": "Waxaan ahay iska hawlinooleh laga yimid England 🇬🇧 oo dhisaya Pierbridge, shirkad ganacsiga gaarka ah oo iibisa mashaariic crypto oo ay asxaabtoodu waydin laga hayaan, oo markaasay u dhiibtaa qoysayaasha hawsha ka qaadi kara. Waxaan xiisaystaa crypto, startups iyo horumarinta software-ka. Waxaan kacdooniyay venture capital iyo acting. Waxaan sidoo kale ahay full-stack developer iyo content creator.",
-    "getInTouch": "Nala soo xariir",
     "tagline": "ENTREPRENEUR • BUILDER • CREATOR • INVESTOR",
     "mumQuote": "\"Iska Aqoonsi oo Ganacsade Xirfadleh\"",
     "mumAttribution": "~ Hooyaday"
@@ -845,12 +834,8 @@
     "a1": "Waxaan ahay iska hawlinooleh oo dhisaya Pierbridge, shirkad ganacsiga gaarka ah ee crypto. Waxaan iibinaa mashaariic leh teknolohji dhabii ah iyo isticmaalayaashi dhabii ah oo ay asxaabtoodu way waydin, markaasay nala kala hadagaa qoysayaasha rabka hawsha kaydhiga. Waxaan sidoo kale dhib-gelin ah ku jiro early-stage startups oo abuur ku sameeya waxyaabaha ku saabsan startups, crypto, iyo dhiska dadweynaha.",
     "q2": "Ma ku heshay xiddigid ama shaqada leh go'aan?",
     "a2": "Maan sameyn shaqada leh go'aan, sida aan u rumaysto in leh go'aan ay mararka qaarkood diidaan. Waxaan doonayo in maalgelin angel ah ku qabaa founders ay jira inaan kaas kale dhisa.",
-    "q3": "Sidee baan kuu soo gudbin karaa fikradda bizniga?",
-    "a3": "I soo dir erayada [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) kaas oo leh kuuskii ku taageerida. Caadiga ahaan waxaan maalgelin karaa ilaa $10,000 oo ku jira wareegyo hore ee seed-ka.",
     "q4": "Maxaa technology ah oo aad u shaqaysaa?",
-    "a4": "Waxaan ugu badan waxaan la shaqeeyo TypeScript, React, Next.js, iyo blockchain technologies. Waxaan ahay full-stack developer oo aan naftayda barday.",
-    "q5": "Ma jiri karaa guest ku sida podcast-kaaga?",
-    "a5": "Waxaan had iyo jeer raadiya in la hadlo founders, investors, iyo builders oo la caadi ah. Soo dir email-ka [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) oo lagu yidhaahdo xaasida oo lala hadlaya waxaad doonaysaan inaan la hadlo."
+    "a4": "Waxaan ugu badan waxaan la shaqeeyo TypeScript, React, Next.js, iyo blockchain technologies. Waxaan ahay full-stack developer oo aan naftayda barday."
   },
   "FilmsPage": {
     "loading": "Hal jira...",

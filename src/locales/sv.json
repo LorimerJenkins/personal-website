@@ -163,9 +163,6 @@
       "Förlorade bokstavligt tusentals dollar till avgifter från slarviga misstag med felaktig programvara",
       "Utvecklade och förlorade att ha ett personligt ego"
     ],
-    "ctaTitle": "Bygger något intressant?",
-    "ctaText": "Jag skulle älska att höra om det.",
-    "getInTouch": "Pitcha mig",
     "disclosuresText": "Läs min",
     "disclosuresLinkText": "ängel investeringsutsägningar",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Status som brittisk investerare",
         "content": "Jag är en **självbekräftad sofistikerad investerare** enligt Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Jag är kvalificerad på grundval av att ha arbetat i professionell egenskap inom finansiering för små och medelstora företag under de senaste två åren (som entreprenör för blockkedjebeskelerarar med investeringar i tidigt stadium).",
         "note": "**För grundare:** Genom att dela investeringsmaterial med mig bekräftar du att du har genomfört lämpliga kontroller enligt det brittiska regelverket för finansiell marknadsföring och rimligen tror att jag är berättigad att ta emot sådan kommunikation. Om du behöver att jag undertecknar ett självcertifieringsformulär innan du delar din pitch, gör jag gärna det."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Om du har några frågor om dessa upplysningar, kontakta mig på heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Jag är en grundare från England 🇬🇧 som bygger Pierbridge, ett private equity-företag som köper kryptoprojekt vars grundare inte hade någonstans att avsluta, och överför dem till operatörer som tar dem vidare. Jag är intresserad av krypto, startups och mjukvaruutveckling. Jag har bakgrund inom riskkapital och skådespeleri. Jag är också fullstack-utvecklare och innehållsskapare.",
-    "getInTouch": "Kom i kontakt",
     "tagline": "ENTREPRENÖR • BYGGARE • SKAPARE • INVESTERARE",
     "mumQuote": "\"Mr professionell affärsman\"",
     "mumAttribution": "~ min mamma"
@@ -852,12 +841,8 @@
     "a1": "Jag är en grundare som bygger Pierbridge, ett private equity-företag för krypto. Vi köper projekt med verklig teknik och verkliga användare vars grundare inte har någon väg ut, och spinnar sedan ut dem till operatörer som vill driva dem. Jag investerar också som ängel i startups i ett tidigt skede och skapar innehål om startups, krypto och att bygga offentligt.",
     "q2": "Är du tillgänglig för konsult- eller rådgivningsarbete?",
     "a2": "Jag gör inte rådgivningsarbete eftersom jag tror att rådgivare ofta är felaktigt motiverade. Jag föredrar att göra ängelinvesteringar i grundare jag vill hjälpa att bygga med direkt.",
-    "q3": "Hur kan jag presentera min startup för dig?",
-    "a3": "Skicka mig ett e-mail på [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) med din pitch deck. Jag investerar vanligtvis upp till $10 000 i pre-seed-rundor.",
     "q4": "Vilka teknologier arbetar du med?",
-    "a4": "Jag arbetar främst med TypeScript, React, Next.js och blockchain-teknologier. Jag är en självlärd full-stack-utvecklare.",
-    "q5": "Kan jag vara gäst i din podcast?",
-    "a5": "Jag söker alltid efter intressanta grundare, investerare och byggare att prata med. Kontakta mig via e-post på [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) med information om dig själv och vad du gärna vill diskutera."
+    "a4": "Jag arbetar främst med TypeScript, React, Next.js och blockchain-teknologier. Jag är en självlärd full-stack-utvecklare."
   },
   "FilmsPage": {
     "loading": "Läser in...",

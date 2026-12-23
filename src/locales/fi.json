@@ -163,9 +163,6 @@
       "Menetti literaalisti tuhansia dollareita maksuja huolimattomista virheistä väärän ohjelmiston käytöstä",
       "Kehitti ja menetti henkilökohtaisen egon"
     ],
-    "ctaTitle": "Rakentaisitko jotain mielenkiintoista?",
-    "ctaText": "Haluaisin kuulla siitä.",
-    "getInTouch": "Esittele minulle",
     "disclosuresText": "Lue minun",
     "disclosuresLinkText": "enkeli-sijoituspaljaistukset",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Yhdistyneen kuningaskunnan sijoittajaasema",
         "content": "Olen **itse sertifioitu kehittynyt sijoittaja** rahoitus- ja markkinatoiminnasta annetun lain 2000 (rahoitusmainos) asetuksen 2005 mukaisesti. Pätevöidyn siihen, koska olen työskennellyt ammatillisella tasolla rahoituksen toimittamisessa pienille ja keskisuurille yrityksille kahden viime vuoden aikana (urakoitsijana lohkoketjuakseleraattorisille ohjelmille, jotka sisältävät varhaisen vaiheen sijoitukset).",
         "note": "**Perustajille:** Jakamalla sijoitusmateriaaleja minulle, vahvista, että olet suorittanut asianmukaiset tarkastukset UK:n rahoitusmainos-säännöksillä ja kohtuullisesti uskolliset, että olen oikeutettu vastaanottamaan tällaisia viestintöä. Jos sinun on allekirjoitettava itsesertifiointilomake ennen esityksesi jakamista, olen mielellään."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Jos sinulla on kysymyksiä näistä tiedoista, ota minuun yhteyttä osoitteessa heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Olen perustajayrittäjä Englannista 🇬🇧 ja rakennan Pierbridgeä, pääomasijoitusyhtiötä, joka ostaa kryptoprojekteja, joiden perustajilla ei ole poistumismahdollisuutta, ja luovuttaa ne operaattoreille, jotka vievät niitä eteenpäin. Olen kiinnostunut kryptosta, startupeista ja ohjelmistokehityksestä. Minulla on tausta pääomasijoittamisesta ja näyttelemisestä. Olen myös full-stack-kehittäjä ja sisällöntuottaja.",
-    "getInTouch": "Ota yhteyttä",
     "tagline": "YRITTÄJÄ • RAKENTAJA • LUOJA • SIJOITTAJA",
     "mumQuote": "\"Herra ammattilainen liikemies\"",
     "mumAttribution": "~ äitini"
@@ -852,12 +841,8 @@
     "a1": "Olen perustajayrittäjä, joka rakentaa Pierbridgeä, pääomasijoitusyhtiötä kryptolle. Ostamme projekteja, joilla on todellinen teknologia ja todellisia käyttäjiä ja joiden perustajilla ei ole poistumismahdollisuutta, ja sitten luovutamme ne operaattoreille, jotka haluavat johtaa niitä. Sijoitan myös enkeli-sijoittajana varhaisvaiheen startupeille ja luon sisältöä startupeista, kryptosta ja julkisesta rakentamisesta.",
     "q2": "Oletko saatavilla konsultaatio- tai neuvonantajatyöhön?",
     "a2": "En tee neuvonantajatyötä, koska uskon, että neuvonantajat ovat usein väärässä asemassa. Haluan mieluummin tehdä enkeli-investointeja perustajiin, joiden kanssa haluan rakentaa suoraan.",
-    "q3": "Kuinka voin esitellä startupiani sinulle?",
-    "a3": "Lähetä minulle sähköpostia osoitteeseen [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) pitchdeckillä. Tyypillisesti investoin enintään 10 000 dollaria pre-seed -rahoituskierroksiin.",
     "q4": "Mitä teknologioita käytät?",
-    "a4": "Työskentelen pääasiassa TypeScriptin, Reactin, Next.js:n ja lohkoketjuteknologioiden kanssa. Olen itseoppiva full-stack-kehittäjä.",
-    "q5": "Voinko olla vieraana podcastissasi?",
-    "a5": "Etsin aina mielenkiintoisia perustajia, sijoittajia ja rakentajia, joiden kanssa voisi keskustella. Ota yhteyttä sähköpostitse osoitteeseen [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) ja kerro hieman itsestäsi ja siitä, mitä haluaisit käsitellä."
+    "a4": "Työskentelen pääasiassa TypeScriptin, Reactin, Next.js:n ja lohkoketjuteknologioiden kanssa. Olen itseoppiva full-stack-kehittäjä."
   },
   "FilmsPage": {
     "loading": "Ladataan...",

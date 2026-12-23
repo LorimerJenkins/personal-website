@@ -10,7 +10,6 @@ function About() {
   const aboutText = isLoading
     ? "I'm a founder from England 🇬🇧 building Pierbridge, a private equity firm that buys crypto projects whose founders had nowhere to exit, and hands them to operators who'll take them further. I'm interested in crypto, startups and software development. I have a background in venture capital and acting. I'm also a full-stack developer and content creator."
     : t("description");
-  const getInTouchText = isLoading ? "Get in touch" : t("getInTouch");
   const taglineText = isLoading
     ? "ENTREPRENEUR • BUILDER • CREATOR • INVESTOR"
     : t("tagline");
@@ -67,15 +66,6 @@ function About() {
         />
         <p className={styles.tagline}>{taglineText}</p>
         <p className={styles.aboutText}>{parseLinks(aboutText)}</p>
-
-        <a
-          href="mailto:heylorimerjenkins@gmail.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.getInTouch}
-        >
-          {getInTouchText}
-        </a>
       </div>
     </div>
   );

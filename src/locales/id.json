@@ -163,9 +163,6 @@
       "Kehilangan ribuan dolar karena biaya dari kesalahan ceroboh menggunakan perangkat lunak yang salah",
       "Mengembangkan dan kehilangan ego pribadi"
     ],
-    "ctaTitle": "Membangun sesuatu yang menarik?",
-    "ctaText": "Saya ingin mendengarnya.",
-    "getInTouch": "Pitch saya",
     "disclosuresText": "Baca saya",
     "disclosuresLinkText": "pengungkapan angel investing",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Status Investor UK",
         "content": "Saya adalah **Investor Sophisticated Bersertifikat Sendiri** berdasarkan Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Saya memenuhi syarat berdasarkan telah bekerja dalam kapasitas profesional dalam penyediaan keuangan untuk usaha kecil dan menengah dalam dua tahun terakhir (sebagai kontraktor untuk program akselerator blockchain yang melibatkan investasi tahap awal).",
         "note": "**Untuk Pendiri:** Dengan berbagi materi investasi dengan saya, Anda mengkonfirmasi bahwa Anda telah melakukan pemeriksaan yang sesuai berdasarkan rezim Promosi Keuangan UK dan secara wajar yakin bahwa saya memenuhi syarat untuk menerima komunikasi tersebut. Jika Anda membutuhkan saya untuk menandatangani formulir auto-sertifikasi sebelum berbagi pitch Anda, saya dengan senang hati akan melakukannya."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Jika Anda memiliki pertanyaan tentang pengungkapan ini, silakan hubungi saya di heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Saya adalah founder dari England 🇬🇧 yang sedang membangun Pierbridge, sebuah firma private equity yang membeli proyek crypto yang pendirinya tidak memiliki jalan keluar, dan menyerahkannya kepada operator yang akan membawanya lebih jauh. Saya tertarik pada crypto, startup, dan pengembangan software. Saya memiliki latar belakang di venture capital dan acting. Saya juga seorang full-stack developer dan content creator.",
-    "getInTouch": "Hubungi saya",
     "tagline": "PENGUSAHA • PEMBANGUN • KREATOR • INVESTOR",
     "mumQuote": "\"Seorang pria bisnis profesional\"",
     "mumAttribution": "~ Ibu saya"
@@ -852,12 +841,8 @@
     "a1": "Saya adalah founder yang membangun Pierbridge, sebuah firma private equity untuk crypto. Kami membeli proyek dengan teknologi nyata dan pengguna nyata yang pendirinya tidak memiliki jalan keluar, kemudian kami pindahkan kepada operator yang ingin menjalankannya. Saya juga angel invest di startup tahap awal dan membuat konten tentang startup, crypto, dan building in public.",
     "q2": "Apakah Anda tersedia untuk pekerjaan konsultasi atau advisory?",
     "a2": "Saya tidak melakukan pekerjaan advisory karena saya percaya bahwa advisor sering kali tidak selaras kepentingannya. Saya lebih suka untuk berinvestasi sebagai angel investor pada founder yang ingin saya bantu membangun secara langsung.",
-    "q3": "Bagaimana cara saya mempresentasikan startup saya kepada Anda?",
-    "a3": "Kirimkan email ke [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) dengan pitch deck Anda. Saya biasanya berinvestasi hingga $10,000 dalam putaran pre-seed.",
     "q4": "Teknologi apa yang Anda gunakan?",
-    "a4": "Saya primarily bekerja dengan TypeScript, React, Next.js, dan teknologi blockchain. Saya adalah seorang full-stack developer yang belajar secara otodidak.",
-    "q5": "Bisakah saya menjadi tamu di podcast Anda?",
-    "a5": "Saya selalu mencari untuk berbicara dengan founder, investor, dan builder yang menarik. Hubungi melalui email di [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) dengan sedikit informasi tentang diri Anda dan apa yang ingin Anda diskusikan."
+    "a4": "Saya primarily bekerja dengan TypeScript, React, Next.js, dan teknologi blockchain. Saya adalah seorang full-stack developer yang belajar secara otodidak."
   },
   "FilmsPage": {
     "loading": "Memuat...",

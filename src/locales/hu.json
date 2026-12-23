@@ -164,9 +164,6 @@
       "Szó szerint több tízezer dollárt veszítettem az olyan gondatlan hibákból eredő díjak miatt, amelyeket helytelen szoftver használatával elkövettem",
       "Fejlesztettem és elvesztettem a személyes egót"
     ],
-    "ctaTitle": "Valami érdekes építésre?",
-    "ctaText": "Szívesen hallok róla.",
-    "getInTouch": "Pitchemé",
     "disclosuresText": "Olvasd el az",
     "disclosuresLinkText": "angyal befektetési nyilatkozatokat",
     "portfolioTitle": "The Sqaud",
@@ -331,13 +328,6 @@
         "title": "UK befektetői státusz",
         "content": "**Önmegerősített kifinomult befektető** vagyok a Financial Services and Markets Act 2000 (Financial Promotion) Order 2005 alapján. Az utolsó két évben a kis- és középvállalkozások finanszírozásának biztosítása terén, szakmai minőségben végzett tevékenység alapján felelek meg (blockchain-gyorsító programok általam végzett szerződéses munkája révén, amely korai szakaszban lévő befektetéseket érint).",
         "note": "**Alapítók számára:** A befektetési dokumentumokat velem megosztva megerősítesz, hogy megfelelő ellenőrzéseket végeztél az Egyesült Királyság Financial Promotions rendszere alatt, és ésszerűen úgy gondolod, hogy jogosult vagyok ilyen levelezéseket kapni. Ha szükséges, hogy aláírjak egy önmegerősítési űrlapot, mielőtt megosztod a pitch anyagodat, szívesen megteszem."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Ha bármilyen kérdésed van ezekről a nyilvánosságokról, velem a heylorimerjenkins@gmail.com-on keresztül vehetsz fel a kapcsolatot."
       }
     ]
   },
@@ -804,7 +794,6 @@
   },
   "About": {
     "description": "Egy angol alapító vagyok 🇬🇧, és a Pierbridge-t építem, egy magánbefektetési céget, amely olyan kriptó projekteket vásárol, amelyek alapítóinak sehol nem volt lehetőségük a kilépésre, és átadja azokat olyan operátoroknak, akik tovább viszik őket. Érdekelnek a kriptó, a startupok és a szoftverfejlesztés. Tapasztalatom van a kockázati tőkefinanszírozás és a színészet területén. Teljes körű fejlesztő és tartalomkészítő is vagyok.",
-    "getInTouch": "Lépj velünk kapcsolatba",
     "tagline": "VÁLLALKOZÓ • ÉPÍTŐ • KREÁTOR • BEFEKTETŐ",
     "mumQuote": "\"Professzionális üzletembert\"",
     "mumAttribution": "~ az anyukám"
@@ -853,12 +842,8 @@
     "a1": "Egy alapító vagyok, aki a Pierbridge-t építem, egy magánbefektetési céget a kriptóhoz. Olyan projekteket vásárolunk, amelyeknek van valódi technológiájuk és valódi felhasználóik, de alapítóiknak nincs kilépési lehetőségük, majd átadjuk azokat az operátoroknak, akik szeretnék őket irányítani. Emellett angelinvestor vagyok a korai fázisú startupok számára, és tartalmat készítek startupokról, kriptóról és a nyilvános építkezésről.",
     "q2": "Elérhető vagy tanácsadási vagy acéltanácsadási munkára?",
     "a2": "Nem végzek tanácsadási munkát, mert úgy gondolom, hogy az acéltanácsadók gyakran nincsenek összhangban. Inkább olyan alapítókba fektetek be, akikkel közvetlenül szeretnék építkezni.",
-    "q3": "Hogyan tudom bemutatni neked az indítványomat?",
-    "a3": "Küldjél nekem egy e-mailt a [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) címre a pitch deck-eddel. Jellemzően 10 000 dollár értékben fektetem be a pre-seed fordulókat.",
     "q4": "Milyen technológiákkal dolgozol?",
-    "a4": "Elsősorban TypeScript, React, Next.js és blokklánc-technológiák terén dolgozom. Autodidakta teljes körű fejlesztő vagyok.",
-    "q5": "Lehet-e vendég a podcastodon?",
-    "a5": "Mindig szívesen beszélek érdekes alapítókkal, befektetőkkel és építkezőkkel. Lépj kapcsolatba emailen keresztül a [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) címen, és mesélj kicsit magadról és arról, mit szeretnél megvitatni."
+    "a4": "Elsősorban TypeScript, React, Next.js és blokklánc-technológiák terén dolgozom. Autodidakta teljes körű fejlesztő vagyok."
   },
   "FilmsPage": {
     "loading": "Betöltés...",

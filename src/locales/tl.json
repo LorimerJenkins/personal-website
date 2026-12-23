@@ -163,9 +163,6 @@
       "Nawalan ng libu-libong dolyar dahil sa bayad mula sa careless mistakes gamit ang maling software",
       "Nag-develop at nawalan ng personal ego"
     ],
-    "ctaTitle": "Bumubuo ng isang bagay na makabuluhan?",
-    "ctaText": "Gustong marinig iyon.",
-    "getInTouch": "Mag-pitch sa akin",
     "disclosuresText": "Basahin ang aming",
     "disclosuresLinkText": "angel investing disclosures",
     "portfolioTitle": "Ang Sqaud",
@@ -330,13 +327,6 @@
         "title": "UK Investor Status",
         "content": "Ako ay isang **Self-Certified Sophisticated Investor** sa ilalim ng Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Nag-qualify ako sa batayan na nagtrabaho sa professional capacity sa provision ng finance para sa small at medium enterprises sa nakaraang dalawang taon (bilang contractor para sa blockchain accelerator programs na kinasasangkutan ng early-stage investment).",
         "note": "**Para sa Founders:** Sa pagbahagi ng investment materials sa akin, kinukumpirma mo na nagsagawa ka ng appropriate checks sa ilalim ng UK Financial Promotions regime at reasonably naniniwala na ako ay eligible na makatanggap ng ganitong communications. Kung kailangan mo ng aking signature sa self-certification form bago magbahagi ng iyong pitch, masaya akong gawin ito."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Kung mayroon kang anumang katanungan tungkol sa mga disclosure na ito, mangyaring makipag-ugnayan sa akin sa heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Ako ay isang founder mula sa England 🇬🇧 na bumubuo ng Pierbridge, isang private equity firm na bumibili ng crypto projects na ang mga founder ay walang paraan upang lumabas, at ibinibigay ang mga ito sa mga operator na magdadala sa kanila pa ng higit pa. Interesado ako sa crypto, startups at software development. Mayroon akong background sa venture capital at acting. Ako rin ay isang full-stack developer at content creator.",
-    "getInTouch": "Makipag-ugnayan",
     "tagline": "ENTREPRENEUR • BUILDER • CREATOR • INVESTOR",
     "mumQuote": "\"Isang propesyonal na negosyante\"",
     "mumAttribution": "~ ang aking Nanay"
@@ -852,12 +841,8 @@
     "a1": "Ako ay isang founder na bumubuo ng Pierbridge, isang private equity firm para sa crypto. Bumibili kami ng mga proyekto na may tunay na teknolohiya at tunay na users na ang mga founder ay walang paraan na lumabas, pagkatapos ay inilulunsad ang mga ito sa mga operator na gustong patakbuhin ang mga ito. Nagangel invest din ako sa early-stage startups at lumilikha ng content tungkol sa startups, crypto, at pagbuo sa publiko.",
     "q2": "Available ka ba para sa consulting o advisory work?",
     "a2": "Hindi ako gumagawa ng advisory work dahil naniniwala ako na ang mga advisors ay madalas na misaligned. Mas gusto ko na mag-angel invest sa mga founders na gusto kong direktang tulungan sa pagbuo.",
-    "q3": "Paano ako makakapag-pitch ng aking startup sa inyo?",
-    "a3": "Magpadala ng email sa [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) kasama ang inyong pitch deck. Karaniwang nag-i-invest ako ng hanggang $10,000 sa pre-seed rounds.",
     "q4": "Anong mga teknolohiya ang iyong ginagamit?",
-    "a4": "Pangunahing gumagamit ako ng TypeScript, React, Next.js, at blockchain technologies. Ako ay isang self-taught full-stack developer.",
-    "q5": "Maaari akong maging guest sa iyong podcast?",
-    "a5": "Palagi akong naghahanap upang makipag-usap sa mga interesanteng founders, investors, at builders. Makipag-ugnayan sa pamamagitan ng email sa [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) kasama ang kaunting impormasyon tungkol sa iyo at kung ano ang gusto mong talakayin."
+    "a4": "Pangunahing gumagamit ako ng TypeScript, React, Next.js, at blockchain technologies. Ako ay isang self-taught full-stack developer."
   },
   "FilmsPage": {
     "loading": "Naglo-load...",

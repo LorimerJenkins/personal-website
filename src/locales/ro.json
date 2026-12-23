@@ -163,9 +163,6 @@
       "Am pierdut literalmente mii de dolari în taxe din greșeli neglijente folosind software incorect",
       "Am dezvoltat și pierdut să am ego personal"
     ],
-    "ctaTitle": "Construiești ceva interesant?",
-    "ctaText": "Aș iubi să aud despre asta.",
-    "getInTouch": "Fă-mă pitch",
     "disclosuresText": "Citește-mi",
     "disclosuresLinkText": "dezvăluirile angel investing",
     "portfolioTitle": "Echipa",
@@ -330,13 +327,6 @@
         "title": "Statut de investitor din Marea Britanie",
         "content": "Sunt un **Investitor sofisticat auto-certificat** conform Legii privind serviciile financiare și piețele din 2000 (Ordinul privind promovarea financiară) 2005. Mă califică pe baza faptului că am lucrat într-o capacitate profesională în furnizarea de finanțare pentru întreprinderi mici și mijlocii în ultimii doi ani (ca contractor pentru programe de accelerare blockchain implicând investiții în etapă incipientă).",
         "note": "**Pentru fondatori:** Prin partajarea materialelor de investiție cu mine, confirmați că ați efectuat verificări adecvate conform regimului de promovare financiară din Marea Britanie și credeți în mod rezonabil că sunt eligibil să primesc astfel de comunicații. Dacă aveți nevoie ca eu să semnez un formular de auto-certificare înainte de a vă partaja pitch-ul, sunt bucuros să o fac."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Dacă aveți întrebări cu privire la aceste dezvăluiri, vă rog contactați-mă la heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Sunt un fondator din Anglia 🇬🇧 care construiesc Pierbridge, o firmă de private equity care cumpără proiecte crypto ale căror fondatori nu aveau unde să iasă, și le predau operatorilor care le vor duce mai departe. Mă interesează crypto, startup-urile și dezvoltarea de software. Am o experiență în capital de risc și acting. Sunt, de asemenea, developer full-stack și content creator.",
-    "getInTouch": "Luați legătura",
     "tagline": "ANTREPRENOR • CONSTRUCTOR • CREATOR • INVESTITOR",
     "mumQuote": "\"Domnul om de afaceri profesionist\"",
     "mumAttribution": "~ mama mea"
@@ -852,12 +841,8 @@
     "a1": "Sunt un fondator care construiesc Pierbridge, o firmă de private equity pentru crypto. Cumpărăm proiecte cu tehnologie reală și utilizatori reali ale căror fondatori nu au nicio cale de ieșire, apoi le prelucrăm operatorilor care doresc să le administreze. De asemenea, fac angel investing în startup-uri în stadiu incipient și creez conținut despre startup-uri, crypto și construire în public.",
     "q2": "Ești disponibil pentru servicii de consulting sau consiliere?",
     "a2": "Nu fac servicii de consiliere deoarece cred că consilierii sunt adesea dezaliniați. Prefer să investesc ca înger în fondatori cu care doresc să construiesc direct.",
-    "q3": "Cum pot să vă prezint startup-ul meu?",
-    "a3": "Trimiteți-mi un e-mail la [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) cu prezentarea dvs. De obicei, investesc până la 10.000 USD în runde pre-seed.",
     "q4": "Ce tehnologii folosești?",
-    "a4": "Lucrez în principal cu TypeScript, React, Next.js și tehnologii blockchain. Sunt developer full-stack autodidact.",
-    "q5": "Pot fi invitat ca oaspete la podcastul tău?",
-    "a5": "Caut întotdeauna să vorbesc cu fondatori, investitori și constructori interesanți. Contactează-mă prin email la [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) cu o scurtă descriere despre tine și ce ai dori să discutați."
+    "a4": "Lucrez în principal cu TypeScript, React, Next.js și tehnologii blockchain. Sunt developer full-stack autodidact."
   },
   "FilmsPage": {
     "loading": "Se încarcă...",

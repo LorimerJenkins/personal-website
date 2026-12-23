@@ -163,9 +163,6 @@
       "Mất hàng ngàn đô la vì phí từ những sai lầm bất cẩn khi sử dụng phần mềm không chính xác",
       "Phát triển và mất đi cái ego cá nhân"
     ],
-    "ctaTitle": "Xây dựng một cái gì đó thú vị?",
-    "ctaText": "Tôi rất muốn nghe về nó.",
-    "getInTouch": "Pitch cho tôi",
     "disclosuresText": "Đọc công bố",
     "disclosuresLinkText": "đầu tư angel của tôi",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Tình Trạng Nhà Đầu Tư Anh",
         "content": "Tôi là một **Nhà Đầu Tư Tinh Tế Tự Chứng Thực** theo Luật Dịch Vụ Tài Chính và Thị Trường năm 2000 (Lệnh Quảng Cáo Tài Chính) năm 2005. Tôi đủ điều kiện dựa trên việc đã làm việc với tư cách chuyên nghiệp trong việc cung cấp tài chính cho các doanh nghiệp nhỏ và vừa trong vòng hai năm qua (với tư cách là nhà thầu cho các chương trình tăng tốc blockchain liên quan đến đầu tư giai đoạn sớm).",
         "note": "**Dành cho Nhà Sáng Lập:** Bằng cách chia sẻ tài liệu đầu tư với tôi, bạn xác nhận rằng bạn đã thực hiện các kiểm tra thích hợp theo chế độ Quảng Cáo Tài Chính của Anh và hợp lý tin rằng tôi có đủ điều kiện để nhận các thông tin liên lạc như vậy. Nếu bạn cần tôi ký một biểu mẫu tự chứng thực trước khi chia sẻ bài kiến ​​nghị của bạn, tôi rất sẵn lòng làm như vậy."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Nếu bạn có bất kỳ câu hỏi nào về những công bố này, vui lòng liên hệ với tôi tại heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Tôi là một nhà sáng lập từ England 🇬🇧 xây dựng Pierbridge, một công ty tư nhân có vốn chủ yếu hoạt động trong lĩnh vực crypto, mua lại các dự án crypto có những người sáng lập không có cách nào để rời khỏi, và chuyển giao chúng cho các nhà điều hành sẽ đưa chúng đi xa hơn. Tôi quan tâm đến crypto, startups và phát triển phần mềm. Tôi có nền tảng về đầu tư mạo hiểm và diễn xuất. Tôi cũng là một nhà phát triển full-stack và người tạo nội dung.",
-    "getInTouch": "Liên hệ với tôi",
     "tagline": "NGƯỜI KINH DOANH • NHÀ XÂY DỰNG • NHÀ SÁNG TẠO • NHÀ ĐẦU TƯ",
     "mumQuote": "\"Người đàn ông kinh doanh chuyên nghiệp\"",
     "mumAttribution": "~ mẹ tôi"
@@ -852,12 +841,8 @@
     "a1": "Tôi là một nhà sáng lập xây dựng Pierbridge, một công ty tư nhân có vốn chủ yếu cho crypto. Chúng tôi mua các dự án có công nghệ thực sự và người dùng thực sự mà những người sáng lập không có cách nào để thoát ra, sau đó tách biệt chúng cho các nhà điều hành muốn quản lý chúng. Tôi cũng đầu tư thiên thần trong các startups giai đoạn đầu và tạo nội dung về startups, crypto và xây dựng công khai.",
     "q2": "Bạn có sẵn sàng để tư vấn hoặc công việc cố vấn không?",
     "a2": "Tôi không làm công việc tư vấn vì tôi tin rằng những cố vấn thường không cùng lợi ích. Tôi thích đầu tư thiên thần vào những nhà sáng lập mà tôi muốn giúp xây dựng trực tiếp.",
-    "q3": "Làm thế nào tôi có thể pitch startup của mình cho bạn?",
-    "a3": "Gửi email cho tôi tại [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) kèm theo pitch deck của bạn. Tôi thường đầu tư tới $10,000 trong các vòng pre-seed.",
     "q4": "Bạn làm việc với những công nghệ nào?",
-    "a4": "Tôi chủ yếu làm việc với TypeScript, React, Next.js và các công nghệ blockchain. Tôi là nhà phát triển full-stack tự học.",
-    "q5": "Tôi có thể là khách mời trên podcast của bạn không?",
-    "a5": "Tôi luôn tìm kiếm cơ hội nói chuyện với những nhà sáng lập, nhà đầu tư và những người xây dựng thú vị. Hãy liên hệ qua email tại [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) với một chút thông tin về bạn và những gì bạn muốn thảo luận."
+    "a4": "Tôi chủ yếu làm việc với TypeScript, React, Next.js và các công nghệ blockchain. Tôi là nhà phát triển full-stack tự học."
   },
   "FilmsPage": {
     "loading": "Đang tải...",

@@ -163,9 +163,6 @@
       "Izgubil sem dobesedno tisoče dolarjev zaradi pristojbin zaradi nemenih napak pri uporabi napačne programske opreme",
       "Razvil sem in izgubil osebni ego"
     ],
-    "ctaTitle": "Gradiš nekaj zanimivega?",
-    "ctaText": "Rad bi poslušal o tem.",
-    "getInTouch": "Pitch mi",
     "disclosuresText": "Preberi moje",
     "disclosuresLinkText": "angel investiranje razkritja",
     "portfolioTitle": "Ekipa",
@@ -330,13 +327,6 @@
         "title": "Status britanskega vlagatelja",
         "content": "Sem **samocertificirani sofisticirani vlagatelj** v skladu s Financialnim zakonom o storitvah in trgih 2000 (Finančna promocija) Naročilo 2005. Izpolnjujem pogoje na podlagi tega, da sem v zadnjih dveh letih deloval v strokovnem zmanjšanju financiranja za mala in srednja podjetja (kot izvajalec za programe pospeševalnikov blockchain, ki vključujejo naložbe v zgodnji fazi).",
         "note": "**Za ustanovitelje:** Z deljenjem naložbenih materialov z menoj potrdite, da ste izvedli ustrezne kontrole v skladu z britanskim režimom finančnih promocij in razumno verjamete, da sem upravičen do prejema takšnih sporočil. Če morate pred deljenjem vašega predloga, da bi podpisal obrazec za samocertifikacijo, sem pripravljen to storiti."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Če imate vprašanja o teh razkritjih, se obrnite name na heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Sem ustanovitelj iz Anglije 🇬🇧, ki gradim Pierbridge, podjetje za zasebni kapital, ki kupuje kriptovalutne projekte, katerih ustanoviteljem ni bilo kje izstopiti, in jih preda operaterjem, ki jih bodo peljali naprej. Zanima me kriptovaluta, startupи in razvoj programske opreme. Imam izkušnje z vlaganjem tveganega kapitala in igranjem. Sem tudi polni sklad razvijalec in ustvarjalec vsebin.",
-    "getInTouch": "Vzpostavi stik",
     "tagline": "PODJETNIK • GRADITELJ • USTVARJALEC • VLAGATELJ",
     "mumQuote": "\"Gospod profesionalni poslovnež\"",
     "mumAttribution": "~ moja mama"
@@ -852,12 +841,8 @@
     "a1": "Sem ustanovitelj, ki gradim Pierbridge, podjetje zasebnega kapitala za kriptovalute. Kupujemo projekte s pravo tehnologijo in pravimi uporabniki, katerih ustanovitelji nimajo izhoda, in jih nato prenesemo operaterjem, ki jih želijo voditi. Tudi anđelsko vlagam v zgodnje startupe in ustvarjam vsebino o startupih, kriptovalutah in gradnji v javnosti.",
     "q2": "Si na voljo za svetovanje ali svetovalsko delo?",
     "a2": "Ne opravljam svetovalskega dela, ker menim, da so svetovalci pogosto neusklajeni s cilji. Raje angelsko investiram v ustanovitelje, ki jih želim direktno pomagati graditi.",
-    "q3": "Kako mi lahko predstaviš svoj startup?",
-    "a3": "Pošlji mi e-pošta na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) s svojimi prezentacijskimi gradivi. Običajno vlagam do 10.000 $ v pred-seed runde.",
     "q4": "S katerimi tehnologijami delaš?",
-    "a4": "Predvsem delam s TypeScript, React, Next.js in blockchain tehnologijami. Sem samouk full-stack razvijalec.",
-    "q5": "Lahko sem gost v tvoj podcast?",
-    "a5": "Vedno iščem zanimive ustanovitelje, investitorje in graditelje. Kontaktiraj me prek e-pošte na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) s krajem informacijo o sebi in kaj bi rad razpravljal."
+    "a4": "Predvsem delam s TypeScript, React, Next.js in blockchain tehnologijami. Sem samouk full-stack razvijalec."
   },
   "FilmsPage": {
     "loading": "Nalaganje...",

@@ -162,9 +162,6 @@
       "Nawubushe amafaranga akabije kuri bayireyubwiriyeyo kubyika mumagambo yabyo bibakeneraga",
       "Nabyubakaga mu mitekerereze yanjye kandi nabikarubanya"
     ],
-    "ctaTitle": "Ubakora ikintu cy'ubwiyunge?",
-    "ctaText": "Niyubwiyunge gusobanukirako.",
-    "getInTouch": "Ntanzi",
     "disclosuresText": "Soma ibisobanuro byanjye",
     "disclosuresLinkText": "icyogezi cy'umwana disclosures",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "Umwanya w'umuntu w'u Bwongereza",
         "content": "Ndi **Umuntu wiyoba arashishoza** mu nzira ya Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Niyoba arashishoza ku bwa ko nahindutse mu rwego rw'ishuri mu ntara ya ibidukiro ku bintu bidafungurwa mu myaka ibiri ishize (nk'umuntu wihembe mu mahoro y'ibyo bisobanuro bya blockchain bivugwa ibyo bisobanuro by'ibigo bidafungurwa).",
         "note": "**Kuri abagereka:** Mu kuva amakuru y'ibidukiro, wiyoba wasubize ko wagize nzira z'ubwongereza kandi wiyoba arashishoza ko ndi umuntu wiyoba arashishoza. Niba ushaka ko ndandike ikintu cy'ubwongereza mbere yuko ushira imvugo yacu, ndi kumirire."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Niba ufite ibibazo ku makuru yubwanjye, kurikirana nanjye kuri heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -795,7 +785,6 @@
   },
   "About": {
     "description": "Ndi muhumuza uhagije mu Bwongereza 🇬🇧 ndenga Pierbridge, isosiyete y'imari ifite intego yo kugura poroide z'iyandikwa iyo imigambi yayo ntacyo yari ifite kugera ahandi, hanyuma ikwibwira abakozi bazaba bagishinzira hejuru. Ndi mu mahoro n'iyandikwa, startup hamwe n'iterambere ry'imvugo. Ndi ubwenge mu mahoro n'iyandikwa hamwe n'imigambi. Ndi naho mugambi wuzuye hamwe n'umuntu wacu w'ibihe.",
-    "getInTouch": "Menya mwandi",
     "tagline": "UMUKINNYI W'IBIKORWA • MUGENZI • UMUBUMBE • UMUSHYITSI",
     "mumQuote": "\"Umuntu wacu wakorera neza mu bijyanye n'ubwenegihugu\"",
     "mumAttribution": "~ nyina wanjye"
@@ -844,12 +833,8 @@
     "a1": "Ndi muhumuza ndenga Pierbridge, isosiyete y'imari ifite intego yo kugura poroide z'iyandikwa. Turagura poroide zifite teknoloji nyinshi hamwe n'abakoresha benshi imigambi yayo ntiyifite inzira yo kuva, hanyuma tuyikubita kubakaozi bazashaka kuyibara. Naho nandi nanahuje mu baandike b'amakuru y'amakuru akavuye hamwe na gushyiramo amakuru yerekana startup, iyandikwa, hamwe n'ubwiyunge bwite.",
     "q2": "Hari ubwoba nkuko ukora gukora no kwiga?",
     "a2": "Sibikora ibiganiro nubwo niyiyumva ko ibiganiro bikunze kutariruta inyungu. Nifite ikinini cyamakomoza mu muanziliza wifuza gukora hamwe nayo mu nzira itazira.",
-    "q3": "Nigute nashobora kukwigisha itoza ryanjye?",
-    "a3": "Ndiherukirire email kuri [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) hamwe n'igitabo cyacu cy'imigambi. Mubisanzwe, ninjiza kugeza kuri $10,000 mu nzira z'ibinyamakuru by'ibanze.",
     "q4": "Ni ibihe bitekhnoloji ubikora?",
-    "a4": "Nshora cyane TypeScript, React, Next.js, n'ikoranabuhanga ry'blockchain. Ndi programmer wuzuye niyewe.",
-    "q5": "Njye nshobora kuba ishami ku mahoro yacu?",
-    "a5": "Nkeneye kuvuga n'ibiganiro bitera neza, abagira amafaranga, n'ababwira. Tuma ibimenyetso ku [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) hamwe n'ibigezweho ku bwiyunge n'ikibazo kugirango tuvuge."
+    "a4": "Nshora cyane TypeScript, React, Next.js, n'ikoranabuhanga ry'blockchain. Ndi programmer wuzuye niyewe."
   },
   "FilmsPage": {
     "loading": "Iratsa...",

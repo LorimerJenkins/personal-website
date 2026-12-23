@@ -162,9 +162,6 @@
       "Ndakakosera nhema inoverengeka mazana akati matanhatu emari nemhuri yangu kwete neshona kubva kumhuri yangu yepachimiro dzakakosa",
       "Ndakagadzira nekunyima kwerudziko rwomumwe chete"
     ],
-    "ctaTitle": "Undiumbira zvakajeka?",
-    "ctaText": "Ndinofunga ndaida kunzwa muvhara.",
-    "getInTouch": "Nditezvikopi",
     "disclosuresText": "Verenga",
     "disclosuresLinkText": "angel investing disclosures yangu",
     "portfolioTitle": "The Sqaud",
@@ -329,13 +326,6 @@
         "title": "Zvokubva kuBhiji",
         "content": "Ndini **Muresi Wakanyora Wokwanira Zvakanyanya** pasi peShirudzo yezvemari neveshambadzo Zvinhu 2000 (Chiratidzo cheshambadzo) Zvinhu 2005. Ndinoratidza pane zvinhu zvokuti ndakashanda mugwaro nezvakanyanya mundoto yezvemari kuve zvemari zveshoma uye zveshambadzo zvine zveshambadzo zvakawanda gore rimwe nerimwe (sembavha yepamureza weshambadzo yemari inotariza zveshambadzo zvakakwanira).",
         "note": "**Kune Varesi:** Paunduparadzira zvemari zveshambadzo, unopikisa kuti watariza zveshambadzo zvakanyanya pasi pezvomureza yeshambadzo yeBhiji uye unogona kuti ndiine tsiko yokugamuchira zvinhu zvakaita zvakavharwa. Kana unoda kuti ndisaine murango wezvinhu zvakawedze kana zvakundirahwidza, ndichigara ndichida."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Kana mune mibvunzo nezveshambadzo izizvozvi, bvunzai neni heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -795,7 +785,6 @@
   },
   "About": {
     "description": "Ndini mushandi kubva England 🇬🇧 ndichivaka Pierbridge, femu yeprivate equity inotengeresa crypto projects vasikana vayo vaiva vasina nzvimbo yokubuda, uye ichizvipa kuna vatariri vachazotora imomo mberi. Ndinechivitiko mukryputo, startups uye kushandura software. Ndine background muvhentchi capital uye acting. Ndiwo full-stack developer uye content creator.",
-    "getInTouch": "Enda nezvokubatana neni",
     "tagline": "MUBAZI WEBHIZINISI • MUGADZIRI • MUSIKI • MUINVESITORI",
     "mumQuote": "\"Murume webhizinesi anetsika\"",
     "mumAttribution": "~ Amai vangu"
@@ -844,12 +833,8 @@
     "a1": "Ndini mushandi ndichivaka Pierbridge, femu yeprivate equity yekryputo. Tinotengeresa miprojekti ine teknolohiya yenguva ino uye vashandumi venguva ino vasikana vayo vashaikwa njira yokubuda, ipapo tinoitosa kuvagari vanoda kuzvimirayira. Ndinoipi uye ndichikunda pane early-stage startups uye ndichishandura zvinhu zvemaprojekti, kryputo, uye kubva mukudzibanisa pamutemo.",
     "q2": "Wawanikwa here pamberi yekubatsira kana hurumende?",
     "a2": "Handiti hurumende sezvo ndinotenda kuti vanhu vehuramende vanowandisana kazhinji. Ndinoda kusanganisa mari pamushandi wekutanga wavasikana vandingoda kubatsira vavake pakupedzisira.",
-    "q3": "Ndingakupitirei sei startup yangu?",
-    "a3": "Nditumire email ku [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) nechipikirizo chako. Ndinowana zvakasikwa kusvika $10,000 muraundu rwepre-seed.",
     "q4": "Zviumbwa zvenziyo zvipi zvaushandisa?",
-    "a4": "Ndinobatsira zvakanyanya neTypeScript, React, Next.js, nematekinoloji echinyakare. Ndiri mudzidzi wembengo-mutsetse wechese chechese.",
-    "q5": "Ndingabva munzira yako yemavhiki here?",
-    "a5": "Ndinogara ndichitsvaga kuvana navatarangi vachisikwa, vanetsi, nevanhu vanovaka. Swikirana ndimuemeri ku [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) nezvishoma zvawe uye chizvino chandingade kuita."
+    "a4": "Ndinobatsira zvakanyanya neTypeScript, React, Next.js, nematekinoloji echinyakare. Ndiri mudzidzi wembengo-mutsetse wechese chechese."
   },
   "FilmsPage": {
     "loading": "Kunyorera...",

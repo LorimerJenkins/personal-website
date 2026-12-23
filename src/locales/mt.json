@@ -163,9 +163,6 @@
       "Tilfet letteralment eluf ta' dollars għal ħlasijiet minn żbalji negliġenti bl-użu ta' softwer ħażin",
       "Żviluppat u tilfet l-ego personali"
     ],
-    "ctaTitle": "Qed tibni xi ħaġa interessanti?",
-    "ctaText": "Jien nħobb nḥares dwaru.",
-    "getInTouch": "Pitch lili",
     "disclosuresText": "Read my",
     "disclosuresLinkText": "angel investing disclosures",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Istatus ta' Investitur tal-UK",
         "content": "Jien **Self-Certified Sophisticated Investor** skont il-Financial Services and Markets Act 2000 (Financial Promotion) Order 2005. Jien nikkwalifika fuq il-bażi ta' ħademtu f'kapaċità professjonali fil-provvista ta' finanza għal intrapriżi żgħar u medji sa jtini snin (bħala kontrawttur għal programmi ta' accelerator tal-blockchain li jinvolvu investiment early-stage).",
         "note": "**Għal Founders:** Billi taqsam materjali ta' investiment magħi, inti tikkonferma li inti ħidt iċċekk xieraq taħt ir-regime tal-UK Financial Promotions u b'raġun tminn li jien iħun li naqbel li nirċeivi tali komunikazzjonijiet. Jekk inti għandek bżonn li jien iniffirma forma ta' self-certification qabel ma taqsam il-pitch tiegħek, jien kuntenta li nagħmel."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Jekk għandek xi mistoqsija dwar dawn it-tħassir, jekk jogħġbok ikkuntattja magħi fuq heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Jien huma fondatur minn Ingilterra 🇬🇧 għal-bini ta' Pierbridge, firma ta' private equity li tixtri proġetti crypto li l-fondaturi tagħhom m'kellux fejn joħorġu, u tagħmilhom lill-operaturi li għandhom ir-rabja li jieħdu lil fuq. Interessat naf crypto, startups u żvilupp tas-softwer. Għandi background fil-venture capital u l-ġugarija. Jien ukoll full-stack developer u content creator.",
-    "getInTouch": "Kommunika magħi",
     "tagline": "IMPRENDITUR • KOSTRUTTUR • KREATUR • INVESTITUR",
     "mumQuote": "\"Raġel ta' negozju professjonali\"",
     "mumAttribution": "~ il-Mummy tiegħi"
@@ -852,12 +841,8 @@
     "a1": "Jien fondatur għal-bini ta' Pierbridge, firma ta' private equity għal crypto. Aħna nixtru proġetti bi teknolohija vera u users vera li l-fondaturi tagħhom m'għandhomx triq biex joħorġu, imbagħad nispiċċawhom lill-operaturi li jridu jidirezzjonuhom. Jien ukoll angel investor f'early-stage startups u noħloq content dwar startups, crypto, u bini pubbliku.",
     "q2": "Intom disponibbli għal xogħol ta' konsulenza jew advisory?",
     "a2": "Ma nagħmilx xogħol ta' advisory peress li nemmnu li l-advisors ħafna drabi mhumiex allinjati. Jien nippreferi li nagħti investimenti fl-ismall fil-fundaturi li nixtieq ngħin biex nibnu magħhom direttament.",
-    "q3": "Kif nista' nippreżenta lil startup tiegħi?",
-    "a3": "Ibgħatli email fuq [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) mal-pitch deck tiegħek. Tipikament ninvesti sa $10,000 f'round pre-seed.",
     "q4": "X'teknolohgiji taħdem magħhom?",
-    "a4": "Jien nippreferixxi naħdem ma' TypeScript, React, Next.js, u blockchain technologies. Jien self-taught full-stack developer.",
-    "q5": "Nista' nkun ospite fuq il-podcast tiegħek?",
-    "a5": "Jien dejjem qed infittex biex nitkellem ma' fundaturi interessanti, investituri, u builders. Ikkuntattja via email fuq [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) b'informazzjoni ftit dwar tiegħek u dwar x'tixtieq tiddiskuti."
+    "a4": "Jien nippreferixxi naħdem ma' TypeScript, React, Next.js, u blockchain technologies. Jien self-taught full-stack developer."
   },
   "FilmsPage": {
     "loading": "Qed jittella...",

@@ -163,9 +163,6 @@
       "Stratil som doslova tisíce dolárov na poplatkoch kvôli nezodpovedným chybám pri používaní nesprávneho softvéru",
       "Vyvinul som si a stratil som svoje osobné ego"
     ],
-    "ctaTitle": "Budováš niečo zaujímavé?",
-    "ctaText": "Rád by som sa o tom dozvedel.",
-    "getInTouch": "Pitch mi",
     "disclosuresText": "Čítaj moje",
     "disclosuresLinkText": "angel investičné zverejnenia",
     "portfolioTitle": "The Sqaud",
@@ -330,13 +327,6 @@
         "title": "Statusu investora vo Veľkej Británii",
         "content": "Som **samocertifikovaný sofistikovaný investor** podľa Zákona o finančných službách a trhoch 2000 (Poriadok finančnej propagácie) 2005. Kvalifikujem sa na základe toho, že som v posledných dvoch rokoch pracoval v profesionálnej kapacite pri poskytovaní financií malým a stredným podnikom (ako dodávateľ pre programy akcelerátorov blockchain s investíciami v ranom štádiu).",
         "note": "**Pre zakladateľov:** Tým, že so mnou zdieľate investičné materiály, potvrdzujete, že ste vykonali vhodné kontroly v rámci režimu UK Financial Promotions a rozumne sa domievate, že som oprávnený na príjem takýchto komunikácií. Ak potrebujete, aby som pred zdieľaním vašej prezentácie podpísal formulár samocertifikácie, s radosťou tak urobím."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Ak máte otázky týkajúce sa týchto zverejnení, kontaktujte ma na adrese heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Som zakladateľ z Anglicka 🇬🇧 ktorý buduje Pierbridge, firmu na nákup majetkových podielov, ktorá kupuje kryptoprojekty, ktorých zakladatelia nemali kde odísť, a odovzdáva ich operátorom, ktorí ich budú ďalej rozvíjať. Zaujímam sa o kryptomeny, startups a vývoj softvéru. Mám skúsenosti z venture kapitálu a herectva. Som aj full-stack vývojár a tvorca obsahu.",
-    "getInTouch": "Kontaktujte ma",
     "tagline": "PODNIKATEĽ • TVORCA • KREATÍVEC • INVESTOR",
     "mumQuote": "\"Pán profesionálny podnikateľ\"",
     "mumAttribution": "~ moja mama"
@@ -852,12 +841,8 @@
     "a1": "Som zakladateľ, ktorý buduje Pierbridge, firmu na nákup majetkových podielov v oblasti kryptomien. Kupujeme projekty s reálnou technológiou a skutočnými používateľmi, ktorých zakladatelia nemajú cestu von, a následne ich prevádzame operátorom, ktorí ich chcú viesť. Tiež investujem ako anjeľský investor v raných štádiách startupov a vytváram obsah o startupoch, kryptomenách a budovaní vo verejnosti.",
     "q2": "Si dostupný na konzultačnú alebo poradenskú prácu?",
     "a2": "Nerobím poradenskú prácu, pretože verím, že poradcovia sú často neusporiadaní. Radšej investujem ako anjel do zakladateľov, s ktorými chcem priamo budovať.",
-    "q3": "Ako mi môžem predstaviť svoju startupovú spoločnosť?",
-    "a3": "Pošlite mi e-mail na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) s vašou pitch deckom. Typicky investujem až 10 000 dolárov v pred-seed kolách.",
     "q4": "S akými technológiami pracuješ?",
-    "a4": "Pracujem primárne s TypeScriptom, Reactom, Next.js a blockchain technológiami. Som samoučený full-stack vývojár.",
-    "q5": "Môžem byť hosťom vo vašom podcaste?",
-    "a5": "Vždy hľadám zaujímavých zakladateľov, investorov a budovateľov. Kontaktuj ma e-mailom na [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) s niečím o sebe a tým, čo by si chcel diskutovať."
+    "a4": "Pracujem primárne s TypeScriptom, Reactom, Next.js a blockchain technológiami. Som samoučený full-stack vývojár."
   },
   "FilmsPage": {
     "loading": "Načítavanie...",

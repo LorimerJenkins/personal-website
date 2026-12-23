@@ -163,9 +163,6 @@
       "Perdu littéralement des milliers de dollars en frais liés à des erreurs d'inattention utilisant un logiciel incorrect",
       "Développé et perdu l'ego personnel"
     ],
-    "ctaTitle": "Construire quelque chose d'intéressant?",
-    "ctaText": "J'aimerais beaucoup en entendre parler.",
-    "getInTouch": "Me pitcher",
     "disclosuresText": "Lire mes",
     "disclosuresLinkText": "divulgations d'investissement angel",
     "portfolioTitle": "L'Équipe",
@@ -330,13 +327,6 @@
         "title": "Statut d'investisseur au Royaume-Uni",
         "content": "Je suis un **Investisseur Averti Autocertifié** en vertu de la Loi de 2000 sur les services et marchés financiers (Ordonnance de 2005 sur la promotion financière). Je suis qualifié sur la base d'avoir travaillé à titre professionnel dans la fourniture de financement pour les petites et moyennes entreprises au cours des deux dernières années (en tant que contractant pour des programmes d'accélérateur blockchain impliquant l'investissement en phase précoce).",
         "note": "**Pour les fondateurs :** En partageant des documents d'investissement avec moi, vous confirmez que vous avez effectué les vérifications appropriées en vertu du régime britannique de promotion financière et raisonnablement croy que je suis admissible à recevoir ces communications. Si vous avez besoin que je signe un formulaire d'auto-certification avant de partager votre pitch, je serai ravi de le faire."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Si vous avez des questions concernant ces divulgations, veuillez me contacter à heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -803,7 +793,6 @@
   },
   "About": {
     "description": "Je suis un fondateur d'Angleterre 🇬🇧 qui construit Pierbridge, une société de capital-investissement qui achète des projets crypto dont les fondateurs n'avaient nulle part où sortir, et les confie à des opérateurs qui les feront progresser. Je m'intéresse à la crypto, aux startups et au développement logiciel. J'ai une formation en capital-risque et en jeu d'acteur. Je suis aussi un développeur full-stack et créateur de contenu.",
-    "getInTouch": "Prenez contact",
     "tagline": "ENTREPRENEUR • CONSTRUCTEUR • CRÉATEUR • INVESTISSEUR",
     "mumQuote": "« Un homme d'affaires très professionnel »",
     "mumAttribution": "~ ma mère"
@@ -852,12 +841,8 @@
     "a1": "Je suis un fondateur qui construit Pierbridge, une société de capital-investissement pour la crypto. Nous achetons des projets ayant une véritable technologie et de vrais utilisateurs dont les fondateurs n'ont aucune issue, puis nous les confions à des opérateurs qui souhaitent les gérer. Je fais également des investissements en tant qu'ange dans des startups en phase précoce et je crée du contenu sur les startups, la crypto et la construction en public.",
     "q2": "Êtes-vous disponible pour du conseil ou du travail consultatif ?",
     "a2": "Je ne fais pas de travail consultatif car je crois que les conseillers ne sont souvent pas alignés. Je préfère investir en tant qu'ange auprès des fondateurs avec lesquels je veux construire directement.",
-    "q3": "Comment puis-je vous présenter ma startup ?",
-    "a3": "Envoyez-moi un e-mail à [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) avec votre pitch deck. J'investis généralement jusqu'à 10 000 $ dans les tours de pré-seed.",
     "q4": "Avec quelles technologies travaillez-vous ?",
-    "a4": "Je travaille principalement avec TypeScript, React, Next.js et les technologies blockchain. Je suis un développeur full-stack autodidacte.",
-    "q5": "Puis-je être invité sur votre podcast ?",
-    "a5": "Je suis toujours à la recherche de fondateurs, investisseurs et constructeurs intéressants pour discuter. Contactez-moi par email à [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) avec un peu plus d'informations sur vous et ce que vous aimeriez discuter."
+    "a4": "Je travaille principalement avec TypeScript, React, Next.js et les technologies blockchain. Je suis un développeur full-stack autodidacte."
   },
   "FilmsPage": {
     "loading": "Chargement...",

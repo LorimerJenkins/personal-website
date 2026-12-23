@@ -161,9 +161,6 @@
       "Ndapotshuka ezinzwini zamadola kwiikhonkho ezenza imizela ekusebenziseni isoftware engelo",
       "Ndaziphakamisela nokuyalahla iminqweno yam kunqobo"
     ],
-    "ctaTitle": "Usenza into ekumkani?",
-    "ctaText": "Ndingaba ziyithanda ukuyiva ngayo.",
-    "getInTouch": "Ndiphakamise",
     "disclosuresText": "Funda ami",
     "disclosuresLinkText": "angel investing disclosures",
     "portfolioTitle": "I-Squad",
@@ -328,13 +325,6 @@
         "title": "Isimo sesitsha se-UK",
         "content": "Ndingu-**Self-Certified Sophisticated Investor** ngaphandle kweFinancial Services and Markets Act 2000 (Financial Promotion) Order 2005. Ndiqinisekile kule-basis yokuba ndithe ndisebenze kwiindawo zokuvuma imali kwenkcubeko yomzali kwaye iinkampani etshona-ehlula kwiinyanga ezimbini ezedlulileyo (njengomsebenzi weblockchain accelerator programs ezibandakanya iinzuzo zokuqala).",
         "note": "**I-Founders:** Ngokwenza amathalathalathi esithe kungubo, uqinisekise ukuba uphume ukuqhagamshelana ethile i-UK Financial Promotions regime kwaye nolungelelo-lwazi lwesithuba esiyomisiwe. Ukuba kufuneka i-self-certification form ngaphambi kokwenza i-pitch yakho, ndisabekuyazi ukwenza ke."
-      },
-      {
-        "type": "divider"
-      },
-      {
-        "type": "text",
-        "content": "Ukuba unayo imibuzo malunga nale ndazelo, nceda uqhagamshelane nam kumapapini angu-heylorimerjenkins@gmail.com."
       }
     ]
   },
@@ -794,7 +784,6 @@
   },
   "About": {
     "description": "Ndim umqali ovela e-England 🇬🇧 endibadala i-Pierbridge, ifirm ye-private equity ethi ithenga iiprojekthi ze-crypto apho abaqali bazo bengananalo indlela yokuphuma, kwaye izinike kwabaqhubi abanokuzisusa. Ndiyanomdla kwi-crypto, izikhululo ezisanda kunqulwa kunye nentuthuko yesoftware. Ndine-background kuvenkela-capital kunye nokubonisa. Ndim na umqali osebenzisana nayo yonke inkqubo kunye nomuntu osenza umxholo.",
-    "getInTouch": "Nxibelelana nandim",
     "tagline": "ISIBINI • UMZI-WENZA • UMYILI • IMITICISELO",
     "mumQuote": "\"Umntu ogqibelele kwibhizinisi\"",
     "mumAttribution": "~ uMama wam"
@@ -843,12 +832,8 @@
     "a1": "Ndim umqali endibadala i-Pierbridge, ifirm ye-private equity ye-crypto. Sithenge iiprojekthi ezinobuchule bokwenene kunye nabasebenzisi bokwenene abaqali bazo bengananalo indlela yokuphuma, emva koko sizinike kwabaqhubi abafuna ukuzisebenza. Ndibuye ndenzele ushwankathelo kwizikhululo ezisanda kunqulwa kunye nokuqala kunye nabantu ukuthuthukisa kwabom.",
     "q2": "Uyakwazi na ukusebenza kuconsulting okanye umsebenzi wokubonelela amacebiso?",
     "a2": "Andikwazi umsebenzi wokubonelela amacebiso kuba ndikholelwa ukuba abantu abonelela amacebiso abahlali benyaniswa. Ndicinga ukuba kuthe cwaka ukubuye imali kwii-startups.",
-    "q3": "Ndingakuthethela kanjani isitartaphu sam?",
-    "a3": "Ndithumele i-imeyile ku-[heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) kunye ne-pitch deck yakho. Ngokufanelekileyo, ndibeka imali esisigidi se-$10,000 kumbutho we-pre-seed.",
     "q4": "Zeziphi izanyathelo zobuchwepheshe ozisebenzisa?",
-    "a4": "Ndisebenza ngokukhethekileyo ne-TypeScript, React, Next.js, kunye netekhnoloji ye-blockchain. Ndim umxini ophuhliswayo owaye azifundela ukwazi.",
-    "q5": "Ingaba ndinokuba umphakamiseli engubungubungwe yakho?",
-    "a5": "Ndisoloko ndilindela ukuthetha nabantu abamdumiswa, abayiliseli, kunye nabantu abakha. Qhagamshelana neyimeyile kule [heylorimerjenkins@gmail.com](mailto:heylorimerjenkins@gmail.com) enentetho engcono malunga nentloni yakho kunye nento oyamkelayo ukuyixoxa."
+    "a4": "Ndisebenza ngokukhethekileyo ne-TypeScript, React, Next.js, kunye netekhnoloji ye-blockchain. Ndim umxini ophuhliswayo owaye azifundela ukwazi."
   },
   "FilmsPage": {
     "loading": "Kulayisha...",
