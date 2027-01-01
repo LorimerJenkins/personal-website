@@ -8,7 +8,7 @@ function About() {
   const t = tSection("About");
 
   const aboutText = isLoading
-    ? "I'm a founder from England 🇬🇧 building Pierbridge, a private equity firm that buys crypto projects whose founders had nowhere to exit, and hands them to operators who'll take them further. I'm interested in crypto, startups and software development. I have a background in venture capital and acting. I'm also a full-stack developer and content creator."
+    ? "I'm a founder from England 🇬🇧 building Pierbridge, an M&A advisory firm for blockchain ecosystems. We merge, restructure and acquire projects so the technology, users and communities behind them keep building. I'm interested in crypto, startups and software development. I have a background in venture capital and acting. I'm also a full-stack developer and content creator."
     : t("description");
   const taglineText = isLoading
     ? "ENTREPRENEUR • BUILDER • CREATOR • INVESTOR"
